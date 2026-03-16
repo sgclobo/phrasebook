@@ -1,0 +1,293 @@
+{
+  "id": 4,
+  "name": "Travel, Transport & Border",
+  "phrases": [
+    {
+      "id": 361,
+      "english": "I am just visiting",
+      "tetum": "Hau mai vizita deit",
+      "portuguese": "Estou apenas de visita",
+      "indonesian": "Saya hanya berkunjung"
+    },
+    {
+      "id": 362,
+      "english": "This is my first time here",
+      "tetum": "Hau foin mak mai  dala ida iha ne'e",
+      "portuguese": "É a minha primeira vez aqui",
+      "indonesian": "Ini pertama kalinya saya di sini"
+    },
+    {
+      "id": 363,
+      "english": "I would like a map",
+      "tetum": "Hau hakarak mapa ida",
+      "portuguese": "Gostaria de um mapa",
+      "indonesian": "Saya ingin peta"
+    },
+    {
+      "id": 364,
+      "english": "Which places do you recommend?",
+      "tetum": "Fatin saida mak ita rekomenda?",
+      "portuguese": "Que lugares recomenda?",
+      "indonesian": "Tempat mana yang Anda rekomendasikan?"
+    },
+    {
+      "id": 365,
+      "english": "I want to visit the old town",
+      "tetum": "Hau hakarak baa vizita parte antiga cidade nian",
+      "portuguese": "Quero visitar a zona antiga da cidade",
+      "indonesian": "Saya ingin mengunjungi kota tua"
+    },
+    {
+      "id": 366,
+      "english": "Is there a guide available?",
+      "tetum": "Iha guia disponivel ka?",
+      "portuguese": "Há algum guia disponível?",
+      "indonesian": "Apakah ada pemandu yang tersedia?"
+    },
+    {
+      "id": 367,
+      "english": "Can I buy tickets here?",
+      "tetum": "Hau bele sosa billete iha ne'e ka?",
+      "portuguese": "Posso comprar bilhetes aqui?",
+      "indonesian": "Bisakah saya membeli tiket di sini?"
+    },
+    {
+      "id": 368,
+      "english": "How long is the trip?",
+      "tetum": "Viajen ne'e to'o oras hira?",
+      "portuguese": "Quanto tempo dura a viagem?",
+      "indonesian": "Berapa lama perjalanannya?"
+    },
+    {
+      "id": 369,
+      "english": "We are travelling with children",
+      "tetum": "Ami viaja ho labarik sira",
+      "portuguese": "Estamos a viajar com crianças",
+      "indonesian": "Kami bepergian dengan anak-anak"
+    },
+    {
+      "id": 370,
+      "english": "I prefer a window seat",
+      "tetum": "Hau gosta fatin tuur besik janela",
+      "portuguese": "Prefiro um lugar à janela",
+      "indonesian": "Saya lebih suka kursi dekat jendela"
+    },
+    {
+      "id": 371,
+      "english": "Can I store my luggage here?",
+      "tetum": "Hau bele rai hau nia bagajen iha ne'e ka?",
+      "portuguese": "Posso guardar a minha bagagem aqui?",
+      "indonesian": "Bisakah saya menyimpan bagasi saya di sini?"
+    },
+    {
+      "id": 372,
+      "english": "Where can I exchange money?",
+      "tetum": "Hau bele troka osan iha ne'ebé?",
+      "portuguese": "Onde posso trocar dinheiro?",
+      "indonesian": "Di mana saya bisa menukar uang?"
+    },
+    {
+      "id": 373,
+      "english": "Is there an information desk?",
+      "tetum": "Iha meja informasaun ka?",
+      "portuguese": "Há um balcão de informações?",
+      "indonesian": "Apakah ada meja informasi?"
+    },
+    {
+      "id": 374,
+      "english": "We missed our connection",
+      "tetum": "Ami lakon ligasaun transporte nian",
+      "portuguese": "Perdemos a nossa ligação",
+      "indonesian": "Kami ketinggalan sambungan perjalanan"
+    },
+    {
+      "id": 375,
+      "english": "I need help with my itinerary",
+      "tetum": "Hau presiza ajuda ho hau nia itinerariu",
+      "portuguese": "Preciso de ajuda com o meu itinerário",
+      "indonesian": "Saya perlu bantuan dengan rencana perjalanan saya"
+    },
+    {
+      "id": 376,
+      "english": "Can I get a refund?",
+      "tetum": "Hau bele hetan reembolsu osan ka?",
+      "portuguese": "Posso obter um reembolso?",
+      "indonesian": "Bisakah saya mendapatkan pengembalian dana?"
+    },
+    {
+      "id": 377,
+      "english": "Please keep your ticket",
+      "tetum": "Favor rai didiak ita nia billete",
+      "portuguese": "Por favor, guarde o seu bilhete",
+      "indonesian": "Tolong simpan tiket Anda"
+    },
+    {
+      "id": 378,
+      "english": "Our tour starts in ten minutes",
+      "tetum": "Ita nia tur hahu iha minutu sanulu",
+      "portuguese": "A nossa visita começa em dez minutos",
+      "indonesian": "Tur kita dimulai dalam sepuluh menit"
+    },
+    {
+      "id": 379,
+      "english": "I need a local SIM card",
+      "tetum": "Hau presiza kartun SIM lokal ida",
+      "portuguese": "Preciso de um cartão SIM local",
+      "indonesian": "Saya perlu kartu SIM lokal"
+    },
+    {
+      "id": 380,
+      "english": "This place is worth visiting",
+      "tetum": "Fatin ida ne'e diak atu vizita",
+      "portuguese": "Este lugar vale a pena visitar",
+      "indonesian": "Tempat ini layak dikunjungi"
+    },
+    {
+      "id": 381,
+      "english": "Here is my passport",
+      "tetum": "Hau nia pasaporte mak ne'e",
+      "portuguese": "Aqui está o meu passaporte",
+      "indonesian": "Ini paspor saya"
+    },
+    {
+      "id": 382,
+      "english": "I am here for tourism",
+      "tetum": "Hau mai atu halo turizmu",
+      "portuguese": "Estou aqui por turismo",
+      "indonesian": "Saya di sini untuk wisata"
+    },
+    {
+      "id": 383,
+      "english": "I am here for work",
+      "tetum": "Hau mai atu halo servisu",
+      "portuguese": "Estou aqui por trabalho",
+      "indonesian": "Saya di sini untuk bekerja"
+    },
+    {
+      "id": 384,
+      "english": "How long can I stay?",
+      "tetum": "Hau bele hela durante tempu hira?",
+      "portuguese": "Quanto tempo posso ficar?",
+      "indonesian": "Berapa lama saya boleh tinggal?"
+    },
+    {
+      "id": 385,
+      "english": "Where do I collect my luggage?",
+      "tetum": "Hau simu hau nia bagajen iha ne'ebé?",
+      "portuguese": "Onde recolho a minha bagagem?",
+      "indonesian": "Di mana saya mengambil bagasi saya?"
+    },
+    {
+      "id": 386,
+      "english": "My luggage is missing",
+      "tetum": "Hau nia bagajen lakon",
+      "portuguese": "A minha bagagem desapareceu",
+      "indonesian": "Bagasi saya hilang"
+    },
+    {
+      "id": 387,
+      "english": "This bag is not mine",
+      "tetum": "Mala ida ne'e la'ós hau nian",
+      "portuguese": "Esta mala não é minha",
+      "indonesian": "Tas ini bukan milik saya"
+    },
+    {
+      "id": 388,
+      "english": "Do I need to fill in this form?",
+      "tetum": "Hau tenke prienxe formulariu ida ne'e ka?",
+      "portuguese": "Preciso de preencher este formulário?",
+      "indonesian": "Apakah saya perlu mengisi formulir ini?"
+    },
+    {
+      "id": 389,
+      "english": "Where is the immigration counter?",
+      "tetum": "Balkaun imigrasaun iha ne'ebé?",
+      "portuguese": "Onde fica o balcão de imigração?",
+      "indonesian": "Loket imigrasi di mana?"
+    },
+    {
+      "id": 390,
+      "english": "I have nothing to declare",
+      "tetum": "Hau laiha buat atu deklara",
+      "portuguese": "Não tenho nada a declarar",
+      "indonesian": "Saya tidak punya barang untuk dideklarasikan"
+    },
+    {
+      "id": 391,
+      "english": "These are personal items",
+      "tetum": "Sasan sira ne'e sasan pesoál",
+      "portuguese": "Estes são artigos pessoais",
+      "indonesian": "Ini barang pribadi"
+    },
+    {
+      "id": 392,
+      "english": "My visa is valid",
+      "tetum": "Hau nia viza válido",
+      "portuguese": "O meu visto é válido",
+      "indonesian": "Visa saya masih berlaku"
+    },
+    {
+      "id": 393,
+      "english": "Where is the departure gate?",
+      "tetum": "Porta partida iha ne'ebé?",
+      "portuguese": "Onde fica a porta de embarque?",
+      "indonesian": "Gerbang keberangkatan di mana?"
+    },
+    {
+      "id": 394,
+      "english": "Boarding has started",
+      "tetum": "Embarque hahu ona",
+      "portuguese": "O embarque começou",
+      "indonesian": "Boarding sudah dimulai"
+    },
+    {
+      "id": 395,
+      "english": "Please show your boarding pass",
+      "tetum": "Favor hatudu boarding pass",
+      "portuguese": "Por favor, mostre o seu cartão de embarque",
+      "indonesian": "Tolong tunjukkan boarding pass Anda"
+    },
+    {
+      "id": 396,
+      "english": "Your flight has been delayed",
+      "tetum": "Ita nia voo hetan atrazu",
+      "portuguese": "O seu voo foi atrasado",
+      "indonesian": "Penerbangan Anda ditunda"
+    },
+    {
+      "id": 397,
+      "english": "Your flight has been cancelled",
+      "tetum": "Ita nia voo kanseladu",
+      "portuguese": "O seu voo foi cancelado",
+      "indonesian": "Penerbangan Anda dibatalkan"
+    },
+    {
+      "id": 398,
+      "english": "Please proceed to security check",
+      "tetum": "Favor ba kontrolu seguransa",
+      "portuguese": "Por favor, dirija-se ao controlo de segurança",
+      "indonesian": "Silakan menuju pemeriksaan keamanan"
+    },
+    {
+      "id": 399,
+      "english": "Take out your laptop",
+      "tetum": "Hasai ita nia laptop",
+      "portuguese": "Retire o seu portátil",
+      "indonesian": "Keluarkan laptop Anda"
+    },
+    {
+      "id": 400,
+      "english": "The gate has changed",
+      "tetum": "Porta troka tiha ona",
+      "portuguese": "A porta mudou",
+      "indonesian": "Gerbangnya berubah"
+    },
+    {
+      "id": 581,
+      "english": "When is the next bus?",
+      "tetum": "Bis tuir mai tuku hira?",
+      "portuguese": "A que horas é o próximo autocarro?",
+      "indonesian": "Bus berikutnya jam berapa?"
+    }
+  ]
+}

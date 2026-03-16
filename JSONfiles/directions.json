@@ -1,0 +1,216 @@
+{
+  "id": 3,
+  "name": "Directions & Navigation",
+  "phrases": [
+    {
+      "id": 31,
+      "english": "Where is...?",
+      "tetum": "...iha ne'ebé?",
+      "portuguese": "Onde está...?",
+      "indonesian": "Di mana...?"
+    },
+    {
+      "id": 32,
+      "english": "Go straight",
+      "tetum": "Ba loos deit",
+      "portuguese": "Vá em frente",
+      "indonesian": "Lurus saja"
+    },
+    {
+      "id": 33,
+      "english": "Turn left",
+      "tetum": "Fila ba karuk",
+      "portuguese": "Vire à esquerda",
+      "indonesian": "Belok kiri"
+    },
+    {
+      "id": 34,
+      "english": "Turn right",
+      "tetum": "Fila ba loos",
+      "portuguese": "Vire à direita",
+      "indonesian": "Belok kanan"
+    },
+    {
+      "id": 35,
+      "english": "Near",
+      "tetum": "Besik",
+      "portuguese": "Perto",
+      "indonesian": "Dekat"
+    },
+    {
+      "id": 36,
+      "english": "Far",
+      "tetum": "Dook",
+      "portuguese": "Longe",
+      "indonesian": "Jauh"
+    },
+    {
+      "id": 37,
+      "english": "Stop here",
+      "tetum": "Para iha ne'e",
+      "portuguese": "Pare aqui",
+      "indonesian": "Berhenti di sini"
+    },
+    {
+      "id": 38,
+      "english": "I am lost",
+      "tetum": "Hau lakon ona",
+      "portuguese": "Estou perdido",
+      "indonesian": "Saya tersesat"
+    },
+    {
+      "id": 39,
+      "english": "Can you help me?",
+      "tetum": "Bele ajuda hau ka?",
+      "portuguese": "Você pode me ajudar?",
+      "indonesian": "Bisakah Anda membantu saya?"
+    },
+    {
+      "id": 40,
+      "english": "How far is it?",
+      "tetum": "Dook ka?",
+      "portuguese": "Quão longe é?",
+      "indonesian": "Seberapa jauh?"
+    },
+    {
+      "id": 481,
+      "english": "Is it within walking distance?",
+      "tetum": "Bele la'o deit ka?",
+      "portuguese": "Fica a uma distância que se possa ir a pé?",
+      "indonesian": "Apakah bisa ditempuh dengan berjalan kaki?"
+    },
+    {
+      "id": 482,
+      "english": "Which way is the city center?",
+      "tetum": "Dalan ba sentru cidade mak ne'ebé?",
+      "portuguese": "Para que lado fica o centro da cidade?",
+      "indonesian": "Pusat kota ke arah mana?"
+    },
+    {
+      "id": 483,
+      "english": "Take the second street on the left",
+      "tetum": "Iha rua segundu fila ba karuk",
+      "portuguese": "Vire na segunda rua à esquerda",
+      "indonesian": "Ambil jalan kedua di kiri"
+    },
+    {
+      "id": 484,
+      "english": "Take the first street on the right",
+      "tetum": "Foti rua primeiru iha liman loos",
+      "portuguese": "Vire na primeira rua à direita",
+      "indonesian": "Ambil jalan pertama di kanan"
+    },
+    {
+      "id": 485,
+      "english": "Keep going until the traffic lights",
+      "tetum": "Kontinua baa to'o semáforu",
+      "portuguese": "Siga em frente até ao semáforo",
+      "indonesian": "Teruslah sampai lampu lalu lintas"
+    },
+    {
+      "id": 486,
+      "english": "Cross the bridge",
+      "tetum": "Hakat liu ponte",
+      "portuguese": "Atravesse a ponte",
+      "indonesian": "Seberangi jembatan"
+    },
+    {
+      "id": 487,
+      "english": "Go past the market",
+      "tetum": "Liu merkadu",
+      "portuguese": "Passe pelo mercado",
+      "indonesian": "Lewati pasar"
+    },
+    {
+      "id": 488,
+      "english": "It is near the church",
+      "tetum": "Besik igreja",
+      "portuguese": "Fica perto da igreja",
+      "indonesian": "Letaknya dekat gereja"
+    },
+    {
+      "id": 489,
+      "english": "It is opposite the bank",
+      "tetum": "Hasoru malu banku",
+      "portuguese": "Fica em frente ao banco",
+      "indonesian": "Letaknya di seberang bank"
+    },
+    {
+      "id": 490,
+      "english": "It is behind the school",
+      "tetum": "Iha eskola nia kotuk",
+      "portuguese": "Fica atrás da escola",
+      "indonesian": "Letaknya di belakang sekolah"
+    },
+    {
+      "id": 491,
+      "english": "It is next to the pharmacy",
+      "tetum": "Iha  farmásia nia sorin",
+      "portuguese": "Fica ao lado da farmácia",
+      "indonesian": "Letaknya di sebelah apotek"
+    },
+    {
+      "id": 492,
+      "english": "You have gone too far",
+      "tetum": "Ita baa dook liu ona",
+      "portuguese": "Foi longe demais",
+      "indonesian": "Anda sudah terlalu jauh"
+    },
+    {
+      "id": 493,
+      "english": "Please show me on the map",
+      "tetum": "Favor hatudu iha mapa",
+      "portuguese": "Por favor, mostre-me no mapa",
+      "indonesian": "Tolong tunjukkan di peta"
+    },
+    {
+      "id": 494,
+      "english": "Is there a shortcut?",
+      "tetum": "Iha dalan klot ka?",
+      "portuguese": "Há algum atalho?",
+      "indonesian": "Apakah ada jalan pintas?"
+    },
+    {
+      "id": 495,
+      "english": "The road is closed ahead",
+      "tetum": "Dalan iha oin taka",
+      "portuguese": "A estrada está fechada mais à frente",
+      "indonesian": "Jalannya ditutup di depan"
+    },
+    {
+      "id": 496,
+      "english": "Use the other entrance",
+      "tetum": "Uza entrada seluk",
+      "portuguese": "Use a outra entrada",
+      "indonesian": "Gunakan pintu masuk yang lain"
+    },
+    {
+      "id": 497,
+      "english": "Walk along the main road",
+      "tetum": "La'o tuir dalan boot",
+      "portuguese": "Siga pela estrada principal",
+      "indonesian": "Berjalanlah di sepanjang jalan utama"
+    },
+    {
+      "id": 498,
+      "english": "The path is steep",
+      "tetum": "Dalan aas",
+      "portuguese": "O caminho é íngreme",
+      "indonesian": "Jalannya menanjak"
+    },
+    {
+      "id": 499,
+      "english": "Be careful, the road is slippery",
+      "tetum": "Kuidadu, dalan ladiak",
+      "portuguese": "Cuidado, a estrada está escorregadia",
+      "indonesian": "Hati-hati, jalannya licin"
+    },
+    {
+      "id": 500,
+      "english": "You will see it on your left side",
+      "tetum": "Ita sei haree iha ita nia liman karuk",
+      "portuguese": "Vai vê-lo do seu lado esquerdo",
+      "indonesian": "Anda akan melihatnya di sebelah kiri"
+    }
+  ]
+}

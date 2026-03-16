@@ -1,0 +1,286 @@
+{
+  "id": 9,
+  "name": "Education, Office & Meetings",
+  "phrases": [
+    {
+      "id": 241,
+      "english": "Which classroom is this?",
+      "tetum": "Sala aula ida ne'e saida?",
+      "portuguese": "Que sala de aula é esta?",
+      "indonesian": "Ini ruang kelas apa?"
+    },
+    {
+      "id": 242,
+      "english": "The lesson starts at eight",
+      "tetum": "Aula hahu tuku ualu",
+      "portuguese": "A aula começa às oito",
+      "indonesian": "Pelajaran mulai jam delapan"
+    },
+    {
+      "id": 243,
+      "english": "Please open your books",
+      "tetum": "Favor loke imi nia livru",
+      "portuguese": "Por favor, abram os vossos livros",
+      "indonesian": "Tolong buka buku kalian"
+    },
+    {
+      "id": 244,
+      "english": "Write your name here",
+      "tetum": "Hakerek imi nia naran iha ne'e",
+      "portuguese": "Escrevam o vosso nome aqui",
+      "indonesian": "Tulis nama kalian di sini"
+    },
+    {
+      "id": 245,
+      "english": "Do your homework tonight",
+      "tetum": "Halo traballu para kaza  kalan ne'e",
+      "portuguese": "Façam o trabalho de casa esta noite",
+      "indonesian": "Kerjakan PR malam ini"
+    },
+    {
+      "id": 246,
+      "english": "Who is absent today?",
+      "tetum": "Se mak la tama?",
+      "portuguese": "Quem está ausente hoje?",
+      "indonesian": "Siapa yang tidak hadir hari ini?"
+    },
+    {
+      "id": 247,
+      "english": "Please form a line",
+      "tetum": "Favor halo liña ida",
+      "portuguese": "Por favor, façam uma fila",
+      "indonesian": "Tolong berbaris"
+    },
+    {
+      "id": 248,
+      "english": "Listen carefully",
+      "tetum": "Rona ho kuidadu",
+      "portuguese": "Escutem com atenção",
+      "indonesian": "Dengarkan baik-baik"
+    },
+    {
+      "id": 249,
+      "english": "Read the first paragraph",
+      "tetum": "Lee paragrafu primeiru",
+      "portuguese": "Leiam o primeiro parágrafo",
+      "indonesian": "Baca paragraf pertama"
+    },
+    {
+      "id": 250,
+      "english": "Answer the question",
+      "tetum": "Hatán pergunta ne'e",
+      "portuguese": "Respondam à pergunta",
+      "indonesian": "Jawab pertanyaannya"
+    },
+    {
+      "id": 251,
+      "english": "Work in pairs",
+      "tetum": "Servisu hamutuk rua-rua",
+      "portuguese": "Trabalhem aos pares",
+      "indonesian": "Bekerjalah berpasangan"
+    },
+    {
+      "id": 252,
+      "english": "Submit your assignment tomorrow",
+      "tetum": "Hatama imi nia tarefa aban",
+      "portuguese": "Entreguem o trabalho amanhã",
+      "indonesian": "Kumpulkan tugas kalian besok"
+    },
+    {
+      "id": 253,
+      "english": "The exam will be next week",
+      "tetum": "Ezame sei iha semana oin",
+      "portuguese": "O exame será na próxima semana",
+      "indonesian": "Ujian akan minggu depan"
+    },
+    {
+      "id": 254,
+      "english": "Please be quiet in the library",
+      "tetum": "Favor hakmatek iha biblioteka",
+      "portuguese": "Por favor, façam silêncio na biblioteca",
+      "indonesian": "Tolong tenang di perpustakaan"
+    },
+    {
+      "id": 255,
+      "english": "This answer is correct",
+      "tetum": "Resposta ida ne'e loos",
+      "portuguese": "Esta resposta está correta",
+      "indonesian": "Jawaban ini benar"
+    },
+    {
+      "id": 256,
+      "english": "This answer is incomplete",
+      "tetum": "Resposta ida ne'e seidauk kompletu",
+      "portuguese": "Esta resposta está incompleta",
+      "indonesian": "Jawaban ini belum lengkap"
+    },
+    {
+      "id": 257,
+      "english": "Please erase the board",
+      "tetum": "Favor hamoos kuadru",
+      "portuguese": "Por favor, apaguem o quadro",
+      "indonesian": "Tolong hapus papan tulis"
+    },
+    {
+      "id": 258,
+      "english": "Bring your notebook tomorrow",
+      "tetum": "Lori imi nia kadernu aban",
+      "portuguese": "Tragam o vosso caderno amanhã",
+      "indonesian": "Bawa buku catatan kalian besok"
+    },
+    {
+      "id": 259,
+      "english": "Class is over",
+      "tetum": "Aula remata ona",
+      "portuguese": "A aula terminou",
+      "indonesian": "Kelas sudah selesai"
+    },
+    {
+      "id": 260,
+      "english": "See you in the next lesson",
+      "tetum": "Hasoru malu fali iha aula tuir mai",
+      "portuguese": "Até à próxima aula",
+      "indonesian": "Sampai pelajaran berikutnya"
+    },
+    {
+      "id": 261,
+      "english": "Please send me the document",
+      "tetum": "Favor haruka dokumentu mai hau",
+      "portuguese": "Por favor, envie-me o documento",
+      "indonesian": "Tolong kirimkan dokumennya kepada saya"
+    },
+    {
+      "id": 262,
+      "english": "I am in a meeting",
+      "tetum": "Hau iha reuniaun",
+      "portuguese": "Estou numa reunião",
+      "indonesian": "Saya sedang rapat"
+    },
+    {
+      "id": 263,
+      "english": "Can we discuss this later?",
+      "tetum": "Ita bele koalia kona-ba ida ne'e depois ka?",
+      "portuguese": "Podemos discutir isto mais tarde?",
+      "indonesian": "Bisakah kita membahas ini nanti?"
+    },
+    {
+      "id": 264,
+      "english": "The manager is not available",
+      "tetum": "Jerente laiha oras ne'e",
+      "portuguese": "O gerente não está disponível",
+      "indonesian": "Manajer tidak tersedia"
+    },
+    {
+      "id": 265,
+      "english": "Please sign here",
+      "tetum": "Favor asina iha ne'e",
+      "portuguese": "Por favor, assine aqui",
+      "indonesian": "Tolong tanda tangan di sini"
+    },
+    {
+      "id": 266,
+      "english": "I will forward the email",
+      "tetum": "Hau sei encaminha email ne'e",
+      "portuguese": "Vou reencaminhar o e-mail",
+      "indonesian": "Saya akan meneruskan emailnya"
+    },
+    {
+      "id": 267,
+      "english": "The printer is not working",
+      "tetum": "Printer la funsiona",
+      "portuguese": "A impressora não está a funcionar",
+      "indonesian": "Printer tidak berfungsi"
+    },
+    {
+      "id": 268,
+      "english": "Please check the attachment",
+      "tetum": "Favor haree anexu ne'e",
+      "portuguese": "Por favor, verifique o anexo",
+      "indonesian": "Tolong periksa lampirannya"
+    },
+    {
+      "id": 269,
+      "english": "We need approval first",
+      "tetum": "Ita presiza aprovasaun uluk",
+      "portuguese": "Precisamos primeiro de aprovação",
+      "indonesian": "Kita perlu persetujuan dulu"
+    },
+    {
+      "id": 270,
+      "english": "The deadline is Friday",
+      "tetum": "Prazu remata iha sexta-feira",
+      "portuguese": "O prazo é sexta-feira",
+      "indonesian": "Batas waktunya hari Jumat"
+    },
+    {
+      "id": 271,
+      "english": "Please revise the report",
+      "tetum": "Favor halo revizaun ba relatoriu ne'e",
+      "portuguese": "Por favor, revise o relatório",
+      "indonesian": "Tolong revisi laporannya"
+    },
+    {
+      "id": 272,
+      "english": "This needs urgent attention",
+      "tetum": "Ida ne'e presiza atensaun urjente",
+      "portuguese": "Isto precisa de atenção urgente",
+      "indonesian": "Ini perlu perhatian segera"
+    },
+    {
+      "id": 273,
+      "english": "Let us schedule another meeting",
+      "tetum": "Mai ita marka reuniaun seluk",
+      "portuguese": "Vamos marcar outra reunião",
+      "indonesian": "Mari kita jadwalkan rapat lain"
+    },
+    {
+      "id": 274,
+      "english": "I am working from home today",
+      "tetum": "Ohin hau servisu hosi uma",
+      "portuguese": "Hoje estou a trabalhar de casa",
+      "indonesian": "Hari ini saya bekerja dari rumah"
+    },
+    {
+      "id": 275,
+      "english": "Can you print two copies?",
+      "tetum": "Ita bele imprimi kopia rua ka?",
+      "portuguese": "Pode imprimir duas cópias?",
+      "indonesian": "Bisakah Anda mencetak dua salinan?"
+    },
+    {
+      "id": 276,
+      "english": "The internet is very slow",
+      "tetum": "Internet ne'e neineik loos",
+      "portuguese": "A internet está muito lenta",
+      "indonesian": "Internetnya sangat lambat"
+    },
+    {
+      "id": 277,
+      "english": "Please share the presentation",
+      "tetum": "Favor partilla apresentasaun ne'e",
+      "portuguese": "Por favor, partilhem a apresentação",
+      "indonesian": "Tolong bagikan presentasinya"
+    },
+    {
+      "id": 278,
+      "english": "We will start on time",
+      "tetum": "Ita sei hahu ho pontual",
+      "portuguese": "Vamos começar a horas",
+      "indonesian": "Kita akan mulai tepat waktu"
+    },
+    {
+      "id": 279,
+      "english": "Thank you for your participation",
+      "tetum": "Obrigadu ba ita boot sira nia partisipasaun",
+      "portuguese": "Obrigado pela participação",
+      "indonesian": "Terima kasih atas partisipasinya"
+    },
+    {
+      "id": 280,
+      "english": "The meeting is finished",
+      "tetum": "Reuniaun remata ona",
+      "portuguese": "A reunião terminou",
+      "indonesian": "Rapat sudah selesai"
+    }
+  ]
+}

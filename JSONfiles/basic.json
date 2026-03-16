@@ -1,0 +1,496 @@
+{
+  "id": 1,
+  "name": "Basics & Social Life",
+  "phrases": [
+    {
+      "id": 1,
+      "english": "Hello",
+      "tetum": "Olá / Bondia",
+      "portuguese": "Olá",
+      "indonesian": "Halo"
+    },
+    {
+      "id": 2,
+      "english": "Good morning",
+      "tetum": "Bondia",
+      "portuguese": "Bom dia",
+      "indonesian": "Selamat pagi"
+    },
+    {
+      "id": 3,
+      "english": "Good afternoon",
+      "tetum": "Botarde",
+      "portuguese": "Boa tarde",
+      "indonesian": "Selamat siang"
+    },
+    {
+      "id": 4,
+      "english": "Good evening",
+      "tetum": "Bonoite",
+      "portuguese": "Boa noite",
+      "indonesian": "Selamat malam"
+    },
+    {
+      "id": 5,
+      "english": "How are you?",
+      "tetum": "Diak ka lae?",
+      "portuguese": "Como está?",
+      "indonesian": "Apa kabar?"
+    },
+    {
+      "id": 6,
+      "english": "I'm fine, thank you",
+      "tetum": "Hau diak, obrigadu",
+      "portuguese": "Estou bem, obrigado",
+      "indonesian": "Saya baik-baik saja, terima kasih"
+    },
+    {
+      "id": 7,
+      "english": "Goodbye",
+      "tetum": "Hau ba ona / Até logo",
+      "portuguese": "Tchau",
+      "indonesian": "Selamat tinggal"
+    },
+    {
+      "id": 8,
+      "english": "See you later",
+      "tetum": "Até logo",
+      "portuguese": "Até mais tarde",
+      "indonesian": "Sampai nanti"
+    },
+    {
+      "id": 9,
+      "english": "Nice to meet you",
+      "tetum": "Kontente tebes hasoru ita",
+      "portuguese": "Prazer em conhecê-lo",
+      "indonesian": "Senang bertemu dengan Anda"
+    },
+    {
+      "id": 10,
+      "english": "Welcome",
+      "tetum": "Bemvindo",
+      "portuguese": "Bem-vindo",
+      "indonesian": "Selamat datang"
+    },
+    {
+      "id": 11,
+      "english": "My name is...",
+      "tetum": "Hau nia naran...",
+      "portuguese": "Meu nome é...",
+      "indonesian": "Nama saya..."
+    },
+    {
+      "id": 12,
+      "english": "What's your name?",
+      "tetum": "Ita nia naran saida?",
+      "portuguese": "Qual é o seu nome?",
+      "indonesian": "Siapa nama Anda?"
+    },
+    {
+      "id": 13,
+      "english": "I am from...",
+      "tetum": "Hau husi...",
+      "portuguese": "Eu sou de...",
+      "indonesian": "Saya dari..."
+    },
+    {
+      "id": 14,
+      "english": "Where are you from?",
+      "tetum": "Ita husi ne'ebé?",
+      "portuguese": "De onde você é?",
+      "indonesian": "Dari mana Anda?"
+    },
+    {
+      "id": 15,
+      "english": "I am... years old",
+      "tetum": "Hau tinan...",
+      "portuguese": "Eu tenho... anos",
+      "indonesian": "Saya berumur... tahun"
+    },
+    {
+      "id": 16,
+      "english": "This is my friend",
+      "tetum": "Ida ne'e hau nia belun",
+      "portuguese": "Este é meu amigo",
+      "indonesian": "Ini teman saya"
+    },
+    {
+      "id": 17,
+      "english": "I speak...",
+      "tetum": "Hau ko'alia...",
+      "portuguese": "Eu falo...",
+      "indonesian": "Saya berbicara..."
+    },
+    {
+      "id": 18,
+      "english": "Do you speak English?",
+      "tetum": "Ita ko'alia Inglés ka lae?",
+      "portuguese": "Você fala inglês?",
+      "indonesian": "Apakah Anda berbicara bahasa Inggris?"
+    },
+    {
+      "id": 19,
+      "english": "I am a student",
+      "tetum": "Hau estudante",
+      "portuguese": "Eu sou estudante",
+      "indonesian": "Saya seorang mahasiswa"
+    },
+    {
+      "id": 20,
+      "english": "I am a teacher",
+      "tetum": "Hau profesor",
+      "portuguese": "Eu sou professor",
+      "indonesian": "Saya seorang guru"
+    },
+    {
+      "id": 95,
+      "english": "How old are you?",
+      "tetum": "Ita tinan hira ona?",
+      "portuguese": "Quantos anos você tem?",
+      "indonesian": "Berapa umur Anda?"
+    },
+    {
+      "id": 96,
+      "english": "Are you married?",
+      "tetum": "Ita kabenain ka?",
+      "portuguese": "Você é casado?",
+      "indonesian": "Apakah Anda sudah menikah?"
+    },
+    {
+      "id": 97,
+      "english": "Do you have children?",
+      "tetum": "Ita iha oan ka?",
+      "portuguese": "Você tem filhos?",
+      "indonesian": "Apakah Anda punya anak?"
+    },
+    {
+      "id": 98,
+      "english": "What do you do for work?",
+      "tetum": "Ita halo serbisu saida?",
+      "portuguese": "O que você faz no trabalho?",
+      "indonesian": "Apa pekerjaan Anda?"
+    },
+    {
+      "id": 99,
+      "english": "Where do you live?",
+      "tetum": "Ita hela iha ne'ebé?",
+      "portuguese": "Onde você mora?",
+      "indonesian": "Di mana Anda tinggal?"
+    },
+    {
+      "id": 100,
+      "english": "Do you like...?",
+      "tetum": "Ita gosta...ka?",
+      "portuguese": "Você gosta de...?",
+      "indonesian": "Apakah Anda suka...?"
+    },
+    {
+      "id": 101,
+      "english": "What's your hobby?",
+      "tetum": "Ita nia hobby saida?",
+      "portuguese": "Qual é seu hobby?",
+      "indonesian": "Apa hobi Anda?"
+    },
+    {
+      "id": 102,
+      "english": "It's beautiful",
+      "tetum": "Bonito tebes",
+      "portuguese": "É bonito",
+      "indonesian": "Bagus sekali"
+    },
+    {
+      "id": 103,
+      "english": "I like this place",
+      "tetum": "Hau gosta fatin ida ne'e",
+      "portuguese": "Eu gosto deste lugar",
+      "indonesian": "Saya suka tempat ini"
+    },
+    {
+      "id": 104,
+      "english": "The weather is nice",
+      "tetum": "Loron diak",
+      "portuguese": "O tempo está bom",
+      "indonesian": "Cuacanya bagus"
+    },
+    {
+      "id": 341,
+      "english": "This is my older sister",
+      "tetum": "Ne'e hau nia mana",
+      "portuguese": "Esta é a minha irmã mais velha",
+      "indonesian": "Ini kakak perempuan saya"
+    },
+    {
+      "id": 342,
+      "english": "This is my younger brother",
+      "tetum": "Ne'e hau nia alin mane",
+      "portuguese": "Este é o meu irmão mais novo",
+      "indonesian": "Ini adik laki-laki saya"
+    },
+    {
+      "id": 343,
+      "english": "My parents live in another town",
+      "tetum": "Hau nia inan-aman hela iha sidade seluk",
+      "portuguese": "Os meus pais vivem noutra cidade",
+      "indonesian": "Orang tua saya tinggal di kota lain"
+    },
+    {
+      "id": 344,
+      "english": "We are visiting relatives",
+      "tetum": "Ami baa vizita familia sira",
+      "portuguese": "Estamos a visitar familiares",
+      "indonesian": "Kami sedang mengunjungi keluarga"
+    },
+    {
+      "id": 345,
+      "english": "My uncle works abroad",
+      "tetum": "Hau nia tiu servisu iha rai-liur",
+      "portuguese": "O meu tio trabalha no estrangeiro",
+      "indonesian": "Paman saya bekerja di luar negeri"
+    },
+    {
+      "id": 346,
+      "english": "My aunt is cooking",
+      "tetum": "Hau nia tia tein hela",
+      "portuguese": "A minha tia está a cozinhar",
+      "indonesian": "Bibi saya sedang memasak"
+    },
+    {
+      "id": 347,
+      "english": "The baby is sleeping",
+      "tetum": "Bebé toba hela",
+      "portuguese": "O bebé está a dormir",
+      "indonesian": "Bayinya sedang tidur"
+    },
+    {
+      "id": 348,
+      "english": "My son goes to school nearby",
+      "tetum": "Hau nia oan mane baa eskola besik",
+      "portuguese": "O meu filho vai para uma escola perto",
+      "indonesian": "Anak laki-laki saya bersekolah di dekat sini"
+    },
+    {
+      "id": 349,
+      "english": "My daughter likes to read",
+      "tetum": "Hau nia oan feto gosta lee",
+      "portuguese": "A minha filha gosta de ler",
+      "indonesian": "Anak perempuan saya suka membaca"
+    },
+    {
+      "id": 350,
+      "english": "My grandmother is at home",
+      "tetum": "Hau nia avó iha uma",
+      "portuguese": "A minha avó está em casa",
+      "indonesian": "Nenek saya ada di rumah"
+    },
+    {
+      "id": 351,
+      "english": "My grandfather walks every morning",
+      "tetum": "Hau nia avô la'o kada dadeer",
+      "portuguese": "O meu avô caminha todas as manhãs",
+      "indonesian": "Kakek saya berjalan setiap pagi"
+    },
+    {
+      "id": 352,
+      "english": "We are a big family",
+      "tetum": "Ami familia boot ida",
+      "portuguese": "Somos uma família grande",
+      "indonesian": "Kami keluarga besar"
+    },
+    {
+      "id": 353,
+      "english": "They are newly married",
+      "tetum": "Sira foin kaben",
+      "portuguese": "Eles casaram-se recentemente",
+      "indonesian": "Mereka baru menikah"
+    },
+    {
+      "id": 354,
+      "english": "Our children are playing outside",
+      "tetum": "Ami nia oan sira halimar iha liur",
+      "portuguese": "Os nossos filhos estão a brincar lá fora",
+      "indonesian": "Anak-anak kami sedang bermain di luar"
+    },
+    {
+      "id": 355,
+      "english": "My cousin will visit next week",
+      "tetum": "Hau nia primu sei mai vizita semana oin",
+      "portuguese": "O meu primo virá visitar-nos na próxima semana",
+      "indonesian": "Sepupu saya akan berkunjung minggu depan"
+    },
+    {
+      "id": 356,
+      "english": "Please greet your family for me",
+      "tetum": "Favor hato'o hau nia kumprimentu ba ita nia familia",
+      "portuguese": "Cumprimente a sua família por mim",
+      "indonesian": "Tolong sampaikan salam saya untuk keluarga Anda"
+    },
+    {
+      "id": 357,
+      "english": "We are having a family meal",
+      "tetum": "Ami haan hamutuk familia nian",
+      "portuguese": "Estamos a fazer uma refeição em família",
+      "indonesian": "Kami sedang makan bersama keluarga"
+    },
+    {
+      "id": 358,
+      "english": "My nephew is very active",
+      "tetum": "Hau nia sobrinu ativu loos",
+      "portuguese": "O meu sobrinho é muito ativo",
+      "indonesian": "Keponakan laki-laki saya sangat aktif"
+    },
+    {
+      "id": 359,
+      "english": "My niece is still very young",
+      "tetum": "Hau nia sobrina sei ki'ik teb-tebes",
+      "portuguese": "A minha sobrinha ainda é muito nova",
+      "indonesian": "Keponakan perempuan saya masih sangat kecil"
+    },
+    {
+      "id": 360,
+      "english": "Family is very important",
+      "tetum": "Familia importante tebes",
+      "portuguese": "A família é muito importante",
+      "indonesian": "Keluarga sangat penting"
+    },
+    {
+      "id": 541,
+      "english": "How was your day?",
+      "tetum": "Ita nia loron oinsá?",
+      "portuguese": "Como foi o seu dia?",
+      "indonesian": "Bagaimana harimu?"
+    },
+    {
+      "id": 542,
+      "english": "It has been a long time",
+      "tetum": "Loron barak ona ita la hasoru malu",
+      "portuguese": "Já passou muito tempo",
+      "indonesian": "Sudah lama sekali"
+    },
+    {
+      "id": 543,
+      "english": "You look well",
+      "tetum": "Ita aparensia diak",
+      "portuguese": "Parece estar bem",
+      "indonesian": "Anda terlihat baik"
+    },
+    {
+      "id": 544,
+      "english": "Please come in",
+      "tetum": "Favor tama mai",
+      "portuguese": "Por favor, entre",
+      "indonesian": "Silakan masuk"
+    },
+    {
+      "id": 545,
+      "english": "Please have a seat",
+      "tetum": "Favor tuur",
+      "portuguese": "Por favor, sente-se",
+      "indonesian": "Silakan duduk"
+    },
+    {
+      "id": 546,
+      "english": "Would you like some coffee?",
+      "tetum": "Ita hakarak kafé ka?",
+      "portuguese": "Quer um café?",
+      "indonesian": "Apakah Anda mau kopi?"
+    },
+    {
+      "id": 547,
+      "english": "Would you like some tea?",
+      "tetum": "Ita hakarak chá ka?",
+      "portuguese": "Quer um chá?",
+      "indonesian": "Apakah Anda mau teh?"
+    },
+    {
+      "id": 548,
+      "english": "Please make yourself comfortable",
+      "tetum": "Favor senti avontade",
+      "portuguese": "Sinta-se à vontade",
+      "indonesian": "Silakan merasa nyaman"
+    },
+    {
+      "id": 549,
+      "english": "We are happy to have you here",
+      "tetum": "Ami kontente ita mai iha ne'e",
+      "portuguese": "Estamos felizes por tê-lo aqui",
+      "indonesian": "Kami senang Anda ada di sini"
+    },
+    {
+      "id": 550,
+      "english": "Let me introduce my friend",
+      "tetum": "Husik hau aprezenta hau nia kolega",
+      "portuguese": "Deixe-me apresentar o meu amigo",
+      "indonesian": "Izinkan saya memperkenalkan teman saya"
+    },
+    {
+      "id": 551,
+      "english": "Please join us",
+      "tetum": "Favor mai hamutuk ho ami",
+      "portuguese": "Por favor, junte-se a nós",
+      "indonesian": "Silakan bergabung dengan kami"
+    },
+    {
+      "id": 552,
+      "english": "That sounds like a good idea",
+      "tetum": "Ne'e hanesan ideia diak ida",
+      "portuguese": "Isso parece uma boa ideia",
+      "indonesian": "Itu terdengar seperti ide yang bagus"
+    },
+    {
+      "id": 553,
+      "english": "I am glad to hear that",
+      "tetum": "Hau kontente rona ida ne'e",
+      "portuguese": "Fico contente por ouvir isso",
+      "indonesian": "Saya senang mendengarnya"
+    },
+    {
+      "id": 554,
+      "english": "That is unfortunate",
+      "tetum": "Ne'e la diak",
+      "portuguese": "Isso é lamentável",
+      "indonesian": "Itu sangat disayangkan"
+    },
+    {
+      "id": 555,
+      "english": "Take care of yourself",
+      "tetum": "Kuidadu-an",
+      "portuguese": "Cuide-se",
+      "indonesian": "Jaga dirimu"
+    },
+    {
+      "id": 556,
+      "english": "Have a safe trip",
+      "tetum": "Boa viajen",
+      "portuguese": "Faça boa viagem",
+      "indonesian": "Semoga perjalananmu aman"
+    },
+    {
+      "id": 557,
+      "english": "Please visit again",
+      "tetum": "Favor mai vizita fali",
+      "portuguese": "Por favor, volte a visitar-nos",
+      "indonesian": "Silakan berkunjung lagi"
+    },
+    {
+      "id": 558,
+      "english": "It was nice talking to you",
+      "tetum": "Diak atu koalia ho ita",
+      "portuguese": "Foi bom falar consigo",
+      "indonesian": "Senang berbicara dengan Anda"
+    },
+    {
+      "id": 559,
+      "english": "Send my regards to everyone",
+      "tetum": "Hato'o hau nia kumprimentu ba hotu-hotu",
+      "portuguese": "Envie os meus cumprimentos a todos",
+      "indonesian": "Sampaikan salam saya kepada semuanya"
+    },
+    {
+      "id": 560,
+      "english": "Have a pleasant evening",
+      "tetum": "Kalan ida diak ba ita",
+      "portuguese": "Tenha uma boa noite",
+      "indonesian": "Semoga malam Anda menyenangkan"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Basics & Social Life"
+    },
+    {
+      "id": 2,
+      "name": "Numbers, Time & Weather"
+    },
+    {
+      "id": 3,
+      "name": "Directions & Navigation"
+    },
+    {
+      "id": 4,
+      "name": "Travel, Transport & Border"
+    },
+    {
+      "id": 5,
+      "name": "Food & Dining"
+    },
+    {
+      "id": 6,
+      "name": "Shopping & Money"
+    },
+    {
+      "id": 7,
+      "name": "Accommodation & Services"
+    },
+    {
+      "id": 8,
+      "name": "Health, Pharmacy & Emergencies"
+    },
+    {
+      "id": 9,
+      "name": "Education, Office & Meetings"
+    },
+    {
+      "id": 10,
+      "name": "Apps, Communication & Technology"
+    }
+  ]
+}

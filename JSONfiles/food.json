@@ -1,0 +1,230 @@
+{
+  "id": 5,
+  "name": "Food & Dining",
+  "phrases": [
+    {
+      "id": 41,
+      "english": "I'm hungry",
+      "tetum": "Hau hamlaha",
+      "portuguese": "Estou com fome",
+      "indonesian": "Saya lapar"
+    },
+    {
+      "id": 42,
+      "english": "I'm thirsty",
+      "tetum": "Hau hamrók",
+      "portuguese": "Estou com sede",
+      "indonesian": "Saya haus"
+    },
+    {
+      "id": 43,
+      "english": "Can I see the menu?",
+      "tetum": "Bele haré menu ka?",
+      "portuguese": "Posso ver o menu?",
+      "indonesian": "Bisakah saya melihat menu?"
+    },
+    {
+      "id": 44,
+      "english": "I would like...",
+      "tetum": "Hau hakarak...",
+      "portuguese": "Eu gostaria...",
+      "indonesian": "Saya ingin..."
+    },
+    {
+      "id": 45,
+      "english": "Water",
+      "tetum": "Bee",
+      "portuguese": "Água",
+      "indonesian": "Air"
+    },
+    {
+      "id": 46,
+      "english": "Rice",
+      "tetum": "Etu",
+      "portuguese": "Arroz",
+      "indonesian": "Nasi"
+    },
+    {
+      "id": 47,
+      "english": "Fish",
+      "tetum": "Ikan",
+      "portuguese": "Peixe",
+      "indonesian": "Ikan"
+    },
+    {
+      "id": 48,
+      "english": "Chicken",
+      "tetum": "Nán Manu",
+      "portuguese": "Frango",
+      "indonesian": "Ayam"
+    },
+    {
+      "id": 49,
+      "english": "Coffee",
+      "tetum": "Kafé",
+      "portuguese": "Café",
+      "indonesian": "Kopi"
+    },
+    {
+      "id": 50,
+      "english": "Tea",
+      "tetum": "Xá",
+      "portuguese": "Chá",
+      "indonesian": "Teh"
+    },
+    {
+      "id": 51,
+      "english": "The bill, please",
+      "tetum": "Konta, favor",
+      "portuguese": "A conta, por favor",
+      "indonesian": "Tagihan, tolong"
+    },
+    {
+      "id": 52,
+      "english": "How much is this?",
+      "tetum": "Ida ne'e hira mak?",
+      "portuguese": "Quanto custa isto?",
+      "indonesian": "Berapa harga ini?"
+    },
+    {
+      "id": 421,
+      "english": "I would like breakfast",
+      "tetum": "Hau hakarak matabixu",
+      "portuguese": "Gostaria de pequeno-almoço",
+      "indonesian": "Saya ingin sarapan"
+    },
+    {
+      "id": 422,
+      "english": "What is today's special?",
+      "tetum": "Pratu espesial ohin saida?",
+      "portuguese": "Qual é o prato do dia?",
+      "indonesian": "Apa menu spesial hari ini?"
+    },
+    {
+      "id": 423,
+      "english": "I do not eat pork",
+      "tetum": "Hau la haan nán fahi",
+      "portuguese": "Eu não como porco",
+      "indonesian": "Saya tidak makan babi"
+    },
+    {
+      "id": 424,
+      "english": "I do not eat beef",
+      "tetum": "Hau la haan nán karau",
+      "portuguese": "Eu não como carne de vaca",
+      "indonesian": "Saya tidak makan daging sapi"
+    },
+    {
+      "id": 425,
+      "english": "Is this dish fresh?",
+      "tetum": "Pratu ida ne'e fresku ka?",
+      "portuguese": "Este prato é fresco?",
+      "indonesian": "Apakah hidangan ini segar?"
+    },
+    {
+      "id": 426,
+      "english": "Please make it less salty",
+      "tetum": "Favor hatún masin",
+      "portuguese": "Por favor, faça-o menos salgado",
+      "indonesian": "Tolong buat kurang asin"
+    },
+    {
+      "id": 427,
+      "english": "No chili, please",
+      "tetum": "Favor, labele tau ai-manas",
+      "portuguese": "Sem malagueta, por favor",
+      "indonesian": "Tanpa cabai, tolong"
+    },
+    {
+      "id": 428,
+      "english": "Can I have extra rice?",
+      "tetum": "Hau bele husu tan etu ka?",
+      "portuguese": "Posso pedir mais arroz?",
+      "indonesian": "Bisakah saya minta nasi tambahan?"
+    },
+    {
+      "id": 429,
+      "english": "Do you have soup?",
+      "tetum": "Ita iha sopa ka?",
+      "portuguese": "Têm sopa?",
+      "indonesian": "Apakah ada sup?"
+    },
+    {
+      "id": 430,
+      "english": "Please bring another spoon",
+      "tetum": "Favor lori kanuru seluk ida mai",
+      "portuguese": "Por favor, traga outra colher",
+      "indonesian": "Tolong bawakan sendok lagi"
+    },
+    {
+      "id": 431,
+      "english": "This table is reserved",
+      "tetum": "Meza ida ne'e rezerva tiha ona",
+      "portuguese": "Esta mesa está reservada",
+      "indonesian": "Meja ini sudah dipesan"
+    },
+    {
+      "id": 432,
+      "english": "How long is the waiting time?",
+      "tetum": "Presiza hein tempu hira?",
+      "portuguese": "Quanto tempo é a espera?",
+      "indonesian": "Berapa lama waktu tunggunya?"
+    },
+    {
+      "id": 433,
+      "english": "I ordered this already",
+      "tetum": "Hau husu tiha ona ida ne'e",
+      "portuguese": "Já pedi isto",
+      "indonesian": "Saya sudah memesan ini"
+    },
+    {
+      "id": 434,
+      "english": "This is not what I ordered",
+      "tetum": "Ida ne'e la'ós saída mak hau husu",
+      "portuguese": "Isto não é o que pedi",
+      "indonesian": "Ini bukan yang saya pesan"
+    },
+    {
+      "id": 435,
+      "english": "Please pack this to take away",
+      "tetum": "Favor embala ida ne'e atu lori",
+      "portuguese": "Por favor, embale isto para levar",
+      "indonesian": "Tolong bungkus ini untuk dibawa pulang"
+    },
+    {
+      "id": 436,
+      "english": "Can I have the dessert menu?",
+      "tetum": "Hau bele haree menu sobremeza ka?",
+      "portuguese": "Posso ver o menu de sobremesas?",
+      "indonesian": "Bisakah saya melihat menu pencuci mulut?"
+    },
+    {
+      "id": 437,
+      "english": "The food is too oily",
+      "tetum": "Hahán ida ne'e mina barak demais",
+      "portuguese": "A comida está muito gordurosa",
+      "indonesian": "Makanannya terlalu berminyak"
+    },
+    {
+      "id": 438,
+      "english": "Do you serve local food?",
+      "tetum": "Ita serve hahán lokal ka?",
+      "portuguese": "Servem comida local?",
+      "indonesian": "Apakah Anda menyajikan makanan lokal?"
+    },
+    {
+      "id": 439,
+      "english": "I would like to pay separately",
+      "tetum": "Hau hakarak selu ketak",
+      "portuguese": "Gostaria de pagar separadamente",
+      "indonesian": "Saya ingin bayar terpisah"
+    },
+    {
+      "id": 440,
+      "english": "Please keep the change",
+      "tetum": "Favor rai troku ne'e",
+      "portuguese": "Fique com o troco",
+      "indonesian": "Simpan kembaliannya"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": 6,
+  "name": "Shopping & Money",
+  "phrases": [
+    {
+      "id": 53,
+      "english": "How much does this cost?",
+      "tetum": "Ida ne'e hira mak?",
+      "portuguese": "Quanto custa isto?",
+      "indonesian": "Berapa harga ini?"
+    },
+    {
+      "id": 54,
+      "english": "It's too expensive",
+      "tetum": "Karu demais",
+      "portuguese": "Está muito caro",
+      "indonesian": "Terlalu mahal"
+    },
+    {
+      "id": 55,
+      "english": "Can you make it cheaper?",
+      "tetum": "Bele hatún uitoan ka?",
+      "portuguese": "Pode fazer mais barato?",
+      "indonesian": "Bisa dibuat lebih murah?"
+    },
+    {
+      "id": 56,
+      "english": "I'll take it",
+      "tetum": "Hau sosa nia",
+      "portuguese": "Eu vou levar",
+      "indonesian": "Saya akan mengambilnya"
+    },
+    {
+      "id": 57,
+      "english": "Do you have...?",
+      "tetum": "Ita iha...ka?",
+      "portuguese": "Você tem...?",
+      "indonesian": "Apakah Anda punya...?"
+    },
+    {
+      "id": 58,
+      "english": "What size?",
+      "tetum": "Tamanho saida?",
+      "portuguese": "Que tamanho?",
+      "indonesian": "Ukuran apa?"
+    },
+    {
+      "id": 59,
+      "english": "Small",
+      "tetum": "Ki'ik",
+      "portuguese": "Pequeno",
+      "indonesian": "Kecil"
+    },
+    {
+      "id": 60,
+      "english": "Medium",
+      "tetum": "Médiu",
+      "portuguese": "Médio",
+      "indonesian": "Sedang"
+    },
+    {
+      "id": 61,
+      "english": "Large",
+      "tetum": "Bo'ot",
+      "portuguese": "Grande",
+      "indonesian": "Besar"
+    },
+    {
+      "id": 62,
+      "english": "Can I pay with card?",
+      "tetum": "Bele selu ho kartaun ka?",
+      "portuguese": "Posso pagar com cartão?",
+      "indonesian": "Bisakah saya bayar dengan kartu?"
+    },
+    {
+      "id": 441,
+      "english": "I am just looking around",
+      "tetum": "Hau haree deit",
+      "portuguese": "Estou só a ver",
+      "indonesian": "Saya hanya melihat-lihat"
+    },
+    {
+      "id": 442,
+      "english": "Do you have this in black?",
+      "tetum": "Iha kor metan ka?",
+      "portuguese": "Tem isto em preto?",
+      "indonesian": "Apakah ada yang warna hitam?"
+    },
+    {
+      "id": 443,
+      "english": "Do you have this in blue?",
+      "tetum": "Ita iha ida ne'e iha kor azul ka?",
+      "portuguese": "Tem isto em azul?",
+      "indonesian": "Apakah ada yang warna biru?"
+    },
+    {
+      "id": 444,
+      "english": "I need a larger one",
+      "tetum": "Hau presiza ida boot liu",
+      "portuguese": "Preciso de um maior",
+      "indonesian": "Saya perlu yang lebih besar"
+    },
+    {
+      "id": 445,
+      "english": "I need a smaller one",
+      "tetum": "Hau presiza ida ki'ik liu",
+      "portuguese": "Preciso de um mais pequeno",
+      "indonesian": "Saya perlu yang lebih kecil"
+    },
+    {
+      "id": 446,
+      "english": "Is this locally made?",
+      "tetum": "Ida ne'e halo iha rai laran ka?",
+      "portuguese": "Isto é produzido localmente?",
+      "indonesian": "Apakah ini dibuat secara lokal?"
+    },
+    {
+      "id": 447,
+      "english": "Is there any discount today?",
+      "tetum": "Ohin iha  deskontu  ka lae?",
+      "portuguese": "Há algum desconto hoje?",
+      "indonesian": "Apakah ada diskon hari ini?"
+    },
+    {
+      "id": 448,
+      "english": "I want to buy this as a gift",
+      "tetum": "Hau hakarak sosa ida ne'e atu fo prezente ba ema",
+      "portuguese": "Quero comprar isto como presente",
+      "indonesian": "Saya ingin membeli ini sebagai hadiah"
+    },
+    {
+      "id": 449,
+      "english": "Can you wrap it?",
+      "tetum": "Ita bele falun ida ne'e ka?",
+      "portuguese": "Pode embrulhá-lo?",
+      "indonesian": "Bisakah Anda membungkusnya?"
+    },
+    {
+      "id": 450,
+      "english": "Do you have a receipt?",
+      "tetum": "Ita iha resibu ka?",
+      "portuguese": "Tem recibo?",
+      "indonesian": "Apakah ada struk?"
+    },
+    {
+      "id": 451,
+      "english": "Where is the cashier?",
+      "tetum": "Kaixeiru iha ne'ebé?",
+      "portuguese": "Onde fica a caixa?",
+      "indonesian": "Kasir di mana?"
+    },
+    {
+      "id": 452,
+      "english": "Can I exchange this later?",
+      "tetum": "Hau bele troka ida ne'e depois ka?",
+      "portuguese": "Posso trocar isto mais tarde?",
+      "indonesian": "Bisakah saya menukar ini nanti?"
+    },
+    {
+      "id": 453,
+      "english": "This size does not fit me",
+      "tetum": "Medida ida ne'e la tama hau",
+      "portuguese": "Este tamanho não me serve",
+      "indonesian": "Ukuran ini tidak pas untuk saya"
+    },
+    {
+      "id": 454,
+      "english": "I am looking for shoes",
+      "tetum": "Hau buka  sapatu",
+      "portuguese": "Estou à procura de sapatos",
+      "indonesian": "Saya sedang mencari sepatu"
+    },
+    {
+      "id": 455,
+      "english": "I am looking for a bag",
+      "tetum": "Hau buka  mala ida",
+      "portuguese": "Estou à procura de uma mala",
+      "indonesian": "Saya sedang mencari tas"
+    },
+    {
+      "id": 456,
+      "english": "This material is good quality",
+      "tetum": "Materiál ida ne'e qualidade diak",
+      "portuguese": "Este material é de boa qualidade",
+      "indonesian": "Bahan ini berkualitas baik"
+    },
+    {
+      "id": 457,
+      "english": "This one is damaged",
+      "tetum": "Ida ne'e aat tiha ona",
+      "portuguese": "Este está danificado",
+      "indonesian": "Yang ini rusak"
+    },
+    {
+      "id": 458,
+      "english": "Do you sell in bulk?",
+      "tetum": "Ita faan iha kuantidade boot ka?",
+      "portuguese": "Vendem por grosso?",
+      "indonesian": "Apakah Anda menjual grosir?"
+    },
+    {
+      "id": 459,
+      "english": "I need twenty pieces",
+      "tetum": "Hau presiza unidade rua-nulu",
+      "portuguese": "Preciso de vinte unidades",
+      "indonesian": "Saya perlu dua puluh buah"
+    },
+    {
+      "id": 460,
+      "english": "Please give me a bag",
+      "tetum": "Favor fo saku ida mai hau",
+      "portuguese": "Por favor, dê-me um saco",
+      "indonesian": "Tolong beri saya kantong"
+    },
+    {
+      "id": 501,
+      "english": "I want to withdraw money",
+      "tetum": "Hau hakarak foti osan",
+      "portuguese": "Quero levantar dinheiro",
+      "indonesian": "Saya ingin menarik uang"
+    },
+    {
+      "id": 502,
+      "english": "I want to deposit money",
+      "tetum": "Hau hakarak hatama osan",
+      "portuguese": "Quero depositar dinheiro",
+      "indonesian": "Saya ingin menyetor uang"
+    },
+    {
+      "id": 503,
+      "english": "Where is the nearest ATM?",
+      "tetum": "ATM besik liu iha ne'ebé?",
+      "portuguese": "Onde fica o multibanco mais próximo?",
+      "indonesian": "ATM terdekat di mana?"
+    },
+    {
+      "id": 504,
+      "english": "My card is not working",
+      "tetum": "Hau nia kartun la funsiona",
+      "portuguese": "O meu cartão não funciona",
+      "indonesian": "Kartu saya tidak berfungsi"
+    },
+    {
+      "id": 505,
+      "english": "The machine kept my card",
+      "tetum": "Mákina tolan tiha hau nia kartun",
+      "portuguese": "A máquina reteve o meu cartão",
+      "indonesian": "Mesin menelan kartu saya"
+    },
+    {
+      "id": 506,
+      "english": "I need to transfer money",
+      "tetum": "Hau presiza transfere osan",
+      "portuguese": "Preciso de transferir dinheiro",
+      "indonesian": "Saya perlu mentransfer uang"
+    },
+    {
+      "id": 507,
+      "english": "Can I pay by bank transfer?",
+      "tetum": "Hau bele selu ho transferénsia bankária ka?",
+      "portuguese": "Posso pagar por transferência bancária?",
+      "indonesian": "Bisakah saya membayar dengan transfer bank?"
+    },
+    {
+      "id": 508,
+      "english": "Please write the account number",
+      "tetum": "Favor hakerek númeru konta",
+      "portuguese": "Por favor, escreva o número da conta",
+      "indonesian": "Tolong tulis nomor rekeningnya"
+    },
+    {
+      "id": 509,
+      "english": "I need a bank statement",
+      "tetum": "Hau presiza ekstratu bankáriu",
+      "portuguese": "Preciso de um extrato bancário",
+      "indonesian": "Saya perlu rekening koran"
+    },
+    {
+      "id": 510,
+      "english": "What is the service fee?",
+      "tetum": "Taxa servisu hira?",
+      "portuguese": "Qual é a taxa de serviço?",
+      "indonesian": "Berapa biaya layanannya?"
+    },
+    {
+      "id": 511,
+      "english": "Can I pay with my phone?",
+      "tetum": "Hau bele selu ho telemovel ka?",
+      "portuguese": "Posso pagar com o telemóvel?",
+      "indonesian": "Bisakah saya membayar dengan ponsel?"
+    },
+    {
+      "id": 512,
+      "english": "Please scan to pay",
+      "tetum": "Favor scan atu selu",
+      "portuguese": "Por favor, digitalize para pagar",
+      "indonesian": "Tolong pindai untuk membayar"
+    },
+    {
+      "id": 513,
+      "english": "The payment did not go through",
+      "tetum": "Pagamentu la tama",
+      "portuguese": "O pagamento não foi processado",
+      "indonesian": "Pembayarannya tidak berhasil"
+    },
+    {
+      "id": 514,
+      "english": "Please try again",
+      "tetum": "Favor koko fila fali",
+      "portuguese": "Por favor, tente novamente",
+      "indonesian": "Tolong coba lagi"
+    },
+    {
+      "id": 515,
+      "english": "I need change for this bill",
+      "tetum": "Hau presiza troku ba nota ida ne'e",
+      "portuguese": "Preciso de troco para esta nota",
+      "indonesian": "Saya perlu uang kembalian untuk uang ini"
+    },
+    {
+      "id": 516,
+      "english": "Can you break this note?",
+      "tetum": "Ita bele troka nota ida ne'e ka?",
+      "portuguese": "Pode trocar esta nota?",
+      "indonesian": "Bisakah Anda menukar uang kertas ini?"
+    },
+    {
+      "id": 517,
+      "english": "I need the payment receipt",
+      "tetum": "Hau presiza resibu pagamentu",
+      "portuguese": "Preciso do recibo de pagamento",
+      "indonesian": "Saya perlu bukti pembayarannya"
+    },
+    {
+      "id": 518,
+      "english": "The account name is different",
+      "tetum": "Naran konta la hanesan",
+      "portuguese": "O nome da conta é diferente",
+      "indonesian": "Nama rekeningnya berbeda"
+    },
+    {
+      "id": 519,
+      "english": "Please confirm the transaction",
+      "tetum": "Favor konfirma tranzasaun ne'e",
+      "portuguese": "Por favor, confirme a transação",
+      "indonesian": "Tolong konfirmasi transaksinya"
+    },
+    {
+      "id": 520,
+      "english": "The balance is not enough",
+      "tetum": "Saldo la to'o",
+      "portuguese": "O saldo não é suficiente",
+      "indonesian": "Saldonya tidak cukup"
+    }
+  ]
+}

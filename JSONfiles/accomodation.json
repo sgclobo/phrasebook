@@ -1,0 +1,216 @@
+{
+  "id": 7,
+  "name": "Accommodation & Services",
+  "phrases": [
+    {
+      "id": 63,
+      "english": "Do you have a room?",
+      "tetum": "Iha kuartu (mamuk) ka?",
+      "portuguese": "Tem um quarto?",
+      "indonesian": "Apakah ada kamar?"
+    },
+    {
+      "id": 64,
+      "english": "How much per night?",
+      "tetum": "Kalan ida hira?",
+      "portuguese": "Quanto por noite?",
+      "indonesian": "Berapa per malam?"
+    },
+    {
+      "id": 65,
+      "english": "I have a reservation",
+      "tetum": "Hau iha rezerva",
+      "portuguese": "Eu tenho uma reserva",
+      "indonesian": "Saya punya reservasi"
+    },
+    {
+      "id": 66,
+      "english": "Check-in",
+      "tetum": "Rejista entrada",
+      "portuguese": "Fazer check-in",
+      "indonesian": "Check-in"
+    },
+    {
+      "id": 67,
+      "english": "Check-out",
+      "tetum": "Xek out",
+      "portuguese": "Fazer check-out",
+      "indonesian": "Check-out"
+    },
+    {
+      "id": 68,
+      "english": "Can I see the room?",
+      "tetum": "Bele haree kuartu ka?",
+      "portuguese": "Posso ver o quarto?",
+      "indonesian": "Bisakah saya melihat kamarnya?"
+    },
+    {
+      "id": 69,
+      "english": "Do you have WiFi?",
+      "tetum": "Iha WiFi ka?",
+      "portuguese": "Tem WiFi?",
+      "indonesian": "Apakah ada WiFi?"
+    },
+    {
+      "id": 70,
+      "english": "What time is breakfast?",
+      "tetum": "Haan dader iha tuku hira?",
+      "portuguese": "A que horas é o café da manhã?",
+      "indonesian": "Jam berapa sarapan?"
+    },
+    {
+      "id": 71,
+      "english": "My room number is...",
+      "tetum": "Hau nia kuartu numeru...",
+      "portuguese": "Meu número do quarto é...",
+      "indonesian": "Nomor kamar saya..."
+    },
+    {
+      "id": 72,
+      "english": "I need help",
+      "tetum": "Hau presiza ajuda",
+      "portuguese": "Eu preciso de ajuda",
+      "indonesian": "Saya butuh bantuan"
+    },
+    {
+      "id": 401,
+      "english": "I booked a single room",
+      "tetum": "Hau rezerva kuartu ida ba ema ida",
+      "portuguese": "Reservei um quarto individual",
+      "indonesian": "Saya memesan kamar single"
+    },
+    {
+      "id": 402,
+      "english": "I booked a double room",
+      "tetum": "Hau rezerva kuartu ida ba ema rua",
+      "portuguese": "Reservei um quarto duplo",
+      "indonesian": "Saya memesan kamar double"
+    },
+    {
+      "id": 403,
+      "english": "Is my room ready?",
+      "tetum": "Hau nia kuartu prontu ka?",
+      "portuguese": "O meu quarto está pronto?",
+      "indonesian": "Apakah kamar saya sudah siap?"
+    },
+    {
+      "id": 404,
+      "english": "Can I have an extra towel?",
+      "tetum": "Hau bele hetan toalla ida tan ka?",
+      "portuguese": "Posso ter uma toalha extra?",
+      "indonesian": "Bisakah saya mendapatkan handuk tambahan?"
+    },
+    {
+      "id": 405,
+      "english": "There is no hot water",
+      "tetum": "Bee manas laiha",
+      "portuguese": "Não há água quente",
+      "indonesian": "Tidak ada air panas"
+    },
+    {
+      "id": 406,
+      "english": "The room is too noisy",
+      "tetum": "Kuartu ne'e barullu demais",
+      "portuguese": "O quarto é demasiado barulhento",
+      "indonesian": "Kamarnya terlalu berisik"
+    },
+    {
+      "id": 407,
+      "english": "Can I change rooms?",
+      "tetum": "Hau bele troka kuartu ka?",
+      "portuguese": "Posso mudar de quarto?",
+      "indonesian": "Bisakah saya ganti kamar?"
+    },
+    {
+      "id": 408,
+      "english": "What time is breakfast served?",
+      "tetum": "Pequenu-almosu serve tuku hira?",
+      "portuguese": "A que horas é servido o pequeno-almoço?",
+      "indonesian": "Sarapan disajikan jam berapa?"
+    },
+    {
+      "id": 409,
+      "english": "Is laundry service available?",
+      "tetum": "Servisu fase ropa iha ka lae?",
+      "portuguese": "Há serviço de lavandaria?",
+      "indonesian": "Apakah ada layanan laundry?"
+    },
+    {
+      "id": 410,
+      "english": "Can you wake me up at six?",
+      "tetum": "Ita bele fanu hau tuku neen ka?",
+      "portuguese": "Pode acordar-me às seis?",
+      "indonesian": "Bisakah Anda membangunkan saya jam enam?"
+    },
+    {
+      "id": 411,
+      "english": "Please clean the room",
+      "tetum": "Favor hamoos kuartu",
+      "portuguese": "Por favor, limpem o quarto",
+      "indonesian": "Tolong bersihkan kamar"
+    },
+    {
+      "id": 412,
+      "english": "I lost my room key",
+      "tetum": "Hau lakon hau kuartu nia nia xave",
+      "portuguese": "Perdi a chave do meu quarto",
+      "indonesian": "Saya kehilangan kunci kamar"
+    },
+    {
+      "id": 413,
+      "english": "Can I pay at checkout?",
+      "tetum": "Hau bele selu iha checkout ka?",
+      "portuguese": "Posso pagar no check-out?",
+      "indonesian": "Bisakah saya membayar saat check-out?"
+    },
+    {
+      "id": 414,
+      "english": "Please call a taxi for me",
+      "tetum": "Favor bolu táxi ida ba hau",
+      "portuguese": "Por favor, chame um táxi para mim",
+      "indonesian": "Tolong panggilkan taksi untuk saya"
+    },
+    {
+      "id": 415,
+      "english": "The air conditioner is too cold",
+      "tetum": "Ar kondisionadu malirin demais",
+      "portuguese": "O ar condicionado está demasiado frio",
+      "indonesian": "AC terlalu dingin"
+    },
+    {
+      "id": 416,
+      "english": "The television does not work",
+      "tetum": "Televizaun la funsiona",
+      "portuguese": "A televisão não funciona",
+      "indonesian": "Televisi tidak berfungsi"
+    },
+    {
+      "id": 417,
+      "english": "Do you have rooms with a view?",
+      "tetum": "Ita iha kuartu ho vista diak ka?",
+      "portuguese": "Têm quartos com vista?",
+      "indonesian": "Apakah ada kamar dengan pemandangan?"
+    },
+    {
+      "id": 418,
+      "english": "I need an invoice",
+      "tetum": "Hau presiza fatura",
+      "portuguese": "Preciso de uma fatura",
+      "indonesian": "Saya perlu faktur"
+    },
+    {
+      "id": 419,
+      "english": "Can I leave my bags after checkout?",
+      "tetum": "Hau bele husik hau nia mala sira depois checkout ka?",
+      "portuguese": "Posso deixar as malas depois do check-out?",
+      "indonesian": "Bisakah saya meninggalkan tas setelah check-out?"
+    },
+    {
+      "id": 420,
+      "english": "Thank you for your hospitality",
+      "tetum": "Obrigadu ba ita boot nia hospitalidade",
+      "portuguese": "Obrigado pela sua hospitalidade",
+      "indonesian": "Terima kasih atas keramahannya"
+    }
+  ]
+}

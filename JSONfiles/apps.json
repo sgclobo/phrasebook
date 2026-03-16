@@ -1,0 +1,146 @@
+{
+  "id": 10,
+  "name": "Apps, Communication & Technology",
+  "phrases": [
+    {
+      "id": 521,
+      "english": "I have no signal",
+      "tetum": "Hau laiha sinal",
+      "portuguese": "Não tenho sinal",
+      "indonesian": "Saya tidak ada sinyal"
+    },
+    {
+      "id": 522,
+      "english": "The WiFi is very slow",
+      "tetum": "WiFi ne'e neineik loos",
+      "portuguese": "O WiFi está muito lento",
+      "indonesian": "WiFi-nya sangat lambat"
+    },
+    {
+      "id": 523,
+      "english": "My battery is low",
+      "tetum": "Hau nia bateria fraku ona",
+      "portuguese": "A minha bateria está fraca",
+      "indonesian": "Baterai saya lemah"
+    },
+    {
+      "id": 524,
+      "english": "Can I charge my phone here?",
+      "tetum": "Hau bele karrega hau nia telemovel iha ne'e ka?",
+      "portuguese": "Posso carregar o meu telemóvel aqui?",
+      "indonesian": "Bisakah saya mengisi daya ponsel di sini?"
+    },
+    {
+      "id": 525,
+      "english": "I will send you a message",
+      "tetum": "Hau sei haruka mensajen ba ita",
+      "portuguese": "Vou enviar-te uma mensagem",
+      "indonesian": "Saya akan mengirimkan pesan kepada Anda"
+    },
+    {
+      "id": 526,
+      "english": "What is the password?",
+      "tetum": "Password mak saida?",
+      "portuguese": "Qual é a palavra-passe?",
+      "indonesian": "Apa kata sandinya?"
+    },
+    {
+      "id": 527,
+      "english": "Please download the app",
+      "tetum": "Favor download aplikasaun ne'e",
+      "portuguese": "Por favor, descarregue a aplicação",
+      "indonesian": "Tolong unduh aplikasinya"
+    },
+    {
+      "id": 528,
+      "english": "I am online now",
+      "tetum": "Hau online agora",
+      "portuguese": "Estou online agora",
+      "indonesian": "Saya sedang online sekarang"
+    },
+    {
+      "id": 529,
+      "english": "The screen is broken",
+      "tetum": "Ekran ne'e nakfera",
+      "portuguese": "O ecrã está partido",
+      "indonesian": "Layarnya pecah"
+    },
+    {
+      "id": 530,
+      "english": "Please mute your microphone",
+      "tetum": "Favor taka ita nia mikrofone",
+      "portuguese": "Por favor, silencie o microfone",
+      "indonesian": "Tolong matikan mikrofon Anda"
+    },
+    {
+      "id": 531,
+      "english": "I cannot hear you",
+      "tetum": "Hau la rona ita",
+      "portuguese": "Não consigo ouvi-lo",
+      "indonesian": "Saya tidak bisa mendengar Anda"
+    },
+    {
+      "id": 532,
+      "english": "Your video is frozen",
+      "tetum": "Ita nia video konjeladu",
+      "portuguese": "O teu vídeo está congelado",
+      "indonesian": "Video Anda terhenti"
+    },
+    {
+      "id": 533,
+      "english": "I will call you on WhatsApp",
+      "tetum": "Hau sei bolu ita hosi WhatsApp",
+      "portuguese": "Vou ligar-te pelo WhatsApp",
+      "indonesian": "Saya akan menelepon Anda lewat WhatsApp"
+    },
+    {
+      "id": 534,
+      "english": "Please share your location",
+      "tetum": "Favor share ita nia lokalizasaun",
+      "portuguese": "Por favor, partilhe a sua localização",
+      "indonesian": "Tolong bagikan lokasi Anda"
+    },
+    {
+      "id": 535,
+      "english": "I have sent the link",
+      "tetum": "Hau haruka tiha ona link ne'e",
+      "portuguese": "Enviei o link",
+      "indonesian": "Saya sudah mengirimkan tautannya"
+    },
+    {
+      "id": 536,
+      "english": "The app needs to update",
+      "tetum": "Aplikasaun ne'e presiza atualiza",
+      "portuguese": "A aplicação precisa de atualizar",
+      "indonesian": "Aplikasi ini perlu diperbarui"
+    },
+    {
+      "id": 537,
+      "english": "I will add you to the group",
+      "tetum": "Hau sei hatama ita iha grupu",
+      "portuguese": "Vou adicionar-te ao grupo",
+      "indonesian": "Saya akan memasukkan Anda ke dalam grup"
+    },
+    {
+      "id": 538,
+      "english": "Please remove me from the group",
+      "tetum": "Favor hasai hau husi grupu ne'e",
+      "portuguese": "Por favor, remova-me do grupo",
+      "indonesian": "Tolong keluarkan saya dari grup"
+    },
+    {
+      "id": 539,
+      "english": "Can you translate this message?",
+      "tetum": "Ita bele tradúz mensajen ida ne'e ka?",
+      "portuguese": "Pode traduzir esta mensagem?",
+      "indonesian": "Bisakah Anda menerjemahkan pesan ini?"
+    },
+    {
+      "id": 540,
+      "english": "Please reply when you are free",
+      "tetum": "Favor responde bainhira ita livre",
+      "portuguese": "Responda quando estiver disponível",
+      "indonesian": "Tolong balas saat Anda senggang"
+    }
+  ]
+}

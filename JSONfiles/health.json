@@ -1,0 +1,496 @@
+{
+  "id": 8,
+  "name": "Health, Pharmacy & Emergencies",
+  "phrases": [
+    {
+      "id": 73,
+      "english": "Help!",
+      "tetum": "Ajuda!",
+      "portuguese": "Socorro!",
+      "indonesian": "Tolong!"
+    },
+    {
+      "id": 74,
+      "english": "Call the police",
+      "tetum": "Telefona ba polisia",
+      "portuguese": "Chame a polícia",
+      "indonesian": "Panggil polisi"
+    },
+    {
+      "id": 75,
+      "english": "I need a doctor",
+      "tetum": "Hau presiza doktor",
+      "portuguese": "Eu preciso de um médico",
+      "indonesian": "Saya butuh dokter"
+    },
+    {
+      "id": 76,
+      "english": "Where is the hospital?",
+      "tetum": "Ospital iha ne'ebé?",
+      "portuguese": "Onde fica o hospital?",
+      "indonesian": "Di mana rumah sakit?"
+    },
+    {
+      "id": 77,
+      "english": "I'm hurt",
+      "tetum": "Hau moras",
+      "portuguese": "Estou ferido",
+      "indonesian": "Saya terluka"
+    },
+    {
+      "id": 78,
+      "english": "I'm sick",
+      "tetum": "Hau moras",
+      "portuguese": "Estou doente",
+      "indonesian": "Saya sakit"
+    },
+    {
+      "id": 79,
+      "english": "Fire!",
+      "tetum": "Ahi!",
+      "portuguese": "Fogo!",
+      "indonesian": "Api!"
+    },
+    {
+      "id": 80,
+      "english": "I lost my passport",
+      "tetum": "Hau nia pasaporte lakon",
+      "portuguese": "Perdi meu passaporte",
+      "indonesian": "Saya kehilangan paspor"
+    },
+    {
+      "id": 81,
+      "english": "Where is the embassy?",
+      "tetum": "Embaixada iha ne'ebé?",
+      "portuguese": "Onde fica a embaixada?",
+      "indonesian": "Di mana kedutaan besar?"
+    },
+    {
+      "id": 82,
+      "english": "I need to call my family",
+      "tetum": "Hau presiza telefona ba hau nia família",
+      "portuguese": "Preciso ligar para minha família",
+      "indonesian": "Saya perlu menelepon keluarga saya"
+    },
+    {
+      "id": 201,
+      "english": "I need an appointment",
+      "tetum": "Hau presiza marka konsulta",
+      "portuguese": "Preciso de marcar uma consulta",
+      "indonesian": "Saya perlu membuat janji"
+    },
+    {
+      "id": 202,
+      "english": "I feel dizzy",
+      "tetum": "Hau sinti oin halai",
+      "portuguese": "Sinto tonturas",
+      "indonesian": "Saya merasa pusing"
+    },
+    {
+      "id": 203,
+      "english": "I cannot sleep well",
+      "tetum": "Hau toba la diak",
+      "portuguese": "Não consigo dormir bem",
+      "indonesian": "Saya tidak bisa tidur nyenyak"
+    },
+    {
+      "id": 204,
+      "english": "My throat is sore",
+      "tetum": "Hau nia kakorok moras",
+      "portuguese": "A minha garganta dói",
+      "indonesian": "Tenggorokan saya sakit"
+    },
+    {
+      "id": 205,
+      "english": "I have a cough",
+      "tetum": "Hau  me'ar",
+      "portuguese": "Estou com tosse",
+      "indonesian": "Saya batuk"
+    },
+    {
+      "id": 206,
+      "english": "I have diarrhea",
+      "tetum": "Hau sintina ben",
+      "portuguese": "Tenho diarreia",
+      "indonesian": "Saya diare"
+    },
+    {
+      "id": 207,
+      "english": "I feel nauseous",
+      "tetum": "Hau senti laran sae",
+      "portuguese": "Sinto náuseas",
+      "indonesian": "Saya merasa mual"
+    },
+    {
+      "id": 208,
+      "english": "I need to rest",
+      "tetum": "Hau presiza deskansa",
+      "portuguese": "Preciso de descansar",
+      "indonesian": "Saya perlu istirahat"
+    },
+    {
+      "id": 209,
+      "english": "Please check my blood pressure",
+      "tetum": "Favor haree hau nia tensaun",
+      "portuguese": "Por favor, verifique a minha tensão arterial",
+      "indonesian": "Tolong periksa tekanan darah saya"
+    },
+    {
+      "id": 210,
+      "english": "I am taking this medicine",
+      "tetum": "Hau hemu hela aimoruk ida ne'e",
+      "portuguese": "Estou a tomar este medicamento",
+      "indonesian": "Saya sedang minum obat ini"
+    },
+    {
+      "id": 211,
+      "english": "I need a prescription",
+      "tetum": "Hau presiza reseita",
+      "portuguese": "Preciso de uma receita",
+      "indonesian": "Saya perlu resep"
+    },
+    {
+      "id": 212,
+      "english": "I am allergic to penicillin",
+      "tetum": "Hau alerjia ba penisilina",
+      "portuguese": "Sou alérgico à penicilina",
+      "indonesian": "Saya alergi terhadap penisilin"
+    },
+    {
+      "id": 213,
+      "english": "My child is sick",
+      "tetum": "Hau nia oan moras",
+      "portuguese": "O meu filho está doente",
+      "indonesian": "Anak saya sakit"
+    },
+    {
+      "id": 214,
+      "english": "He has a fever since yesterday",
+      "tetum": "Nia isin manas hahu hosi horseik",
+      "portuguese": "Ele está com febre desde ontem",
+      "indonesian": "Dia demam sejak kemarin"
+    },
+    {
+      "id": 215,
+      "english": "Can I see the nurse first?",
+      "tetum": "Bele hasoru uluk enfermeiru ka?",
+      "portuguese": "Posso ver primeiro o enfermeiro?",
+      "indonesian": "Bisakah saya bertemu perawat dulu?"
+    },
+    {
+      "id": 216,
+      "english": "Where is the waiting room?",
+      "tetum": "Sala hein iha ne'ebé?",
+      "portuguese": "Onde fica a sala de espera?",
+      "indonesian": "Ruang tunggu di mana?"
+    },
+    {
+      "id": 217,
+      "english": "Please sit down here",
+      "tetum": "Favor tuur iha ne'e",
+      "portuguese": "Por favor, sente-se aqui",
+      "indonesian": "Silakan duduk di sini"
+    },
+    {
+      "id": 218,
+      "english": "You need to drink more water",
+      "tetum": "Ita tenke hemu bee barak",
+      "portuguese": "Precisa de beber mais água",
+      "indonesian": "Anda perlu minum lebih banyak air"
+    },
+    {
+      "id": 219,
+      "english": "Take this medicine after meals",
+      "tetum": "Hemu aimoruk ida ne'e depois de haan",
+      "portuguese": "Tome este medicamento depois das refeições",
+      "indonesian": "Minum obat ini setelah makan"
+    },
+    {
+      "id": 220,
+      "english": "Come back in three days",
+      "tetum": "Fila fali mai iha loron tolu",
+      "portuguese": "Volte daqui a três dias",
+      "indonesian": "Kembali lagi dalam tiga hari"
+    },
+    {
+      "id": 221,
+      "english": "Do you have painkillers?",
+      "tetum": "Ita boot sira iha aimoruk halakon moras ka?",
+      "portuguese": "Tem analgésicos?",
+      "indonesian": "Apakah ada obat pereda nyeri?"
+    },
+    {
+      "id": 222,
+      "english": "I need cough syrup",
+      "tetum": "Hau presiza xarope ba me'ar",
+      "portuguese": "Preciso de xarope para a tosse",
+      "indonesian": "Saya perlu sirup batuk"
+    },
+    {
+      "id": 223,
+      "english": "Do you sell vitamins?",
+      "tetum": "Ita faan vitamina ka?",
+      "portuguese": "Vendem vitaminas?",
+      "indonesian": "Apakah Anda menjual vitamin?"
+    },
+    {
+      "id": 224,
+      "english": "This medicine is finished",
+      "tetum": "Aimoruk ida ne'e hotu ona",
+      "portuguese": "Este medicamento está esgotado",
+      "indonesian": "Obat ini sudah habis"
+    },
+    {
+      "id": 225,
+      "english": "Is there a cheaper alternative?",
+      "tetum": "Iha alternativa ne'ebé barato liu ka?",
+      "portuguese": "Há uma alternativa mais barata?",
+      "indonesian": "Apakah ada alternatif yang lebih murah?"
+    },
+    {
+      "id": 226,
+      "english": "How many times a day should I take it?",
+      "tetum": "Hau tenke hemu dala hira loron ida?",
+      "portuguese": "Quantas vezes por dia devo tomá-lo?",
+      "indonesian": "Berapa kali sehari saya harus meminumnya?"
+    },
+    {
+      "id": 227,
+      "english": "Before meals or after meals?",
+      "tetum": "Antes ka depois de haan?",
+      "portuguese": "Antes ou depois das refeições?",
+      "indonesian": "Sebelum atau sesudah makan?"
+    },
+    {
+      "id": 228,
+      "english": "Can children take this?",
+      "tetum": "Labarik bele hemu ida ne'e ka?",
+      "portuguese": "As crianças podem tomar isto?",
+      "indonesian": "Apakah anak-anak boleh minum ini?"
+    },
+    {
+      "id": 229,
+      "english": "What is the dosage?",
+      "tetum": "Doze  hira?",
+      "portuguese": "Qual é a dosagem?",
+      "indonesian": "Berapa dosisnya?"
+    },
+    {
+      "id": 230,
+      "english": "Please write the instructions",
+      "tetum": "Favor hakerek instrusaun",
+      "portuguese": "Por favor, escreva as instruções",
+      "indonesian": "Tolong tulis petunjuknya"
+    },
+    {
+      "id": 231,
+      "english": "Do I need a prescription for this?",
+      "tetum": "Hau presiza reseita ba ida ne'e ka?",
+      "portuguese": "Preciso de receita para isto?",
+      "indonesian": "Apakah saya perlu resep untuk ini?"
+    },
+    {
+      "id": 232,
+      "english": "Can I buy only one strip?",
+      "tetum": "Bele sosa deit strip ida ka?",
+      "portuguese": "Posso comprar apenas uma cartela?",
+      "indonesian": "Bolehkah saya membeli hanya satu strip?"
+    },
+    {
+      "id": 233,
+      "english": "Show me the expiry date",
+      "tetum": "Hatudu data validade",
+      "portuguese": "Mostre-me a data de validade",
+      "indonesian": "Tunjukkan tanggal kedaluwarsanya"
+    },
+    {
+      "id": 234,
+      "english": "This cream is for the skin",
+      "tetum": "Kreme ida ne'e ba kulit",
+      "portuguese": "Este creme é para a pele",
+      "indonesian": "Krim ini untuk kulit"
+    },
+    {
+      "id": 235,
+      "english": "I need something for a headache",
+      "tetum": "Hau presiza buat ida ba ulun moras",
+      "portuguese": "Preciso de algo para dor de cabeça",
+      "indonesian": "Saya butuh sesuatu untuk sakit kepala"
+    },
+    {
+      "id": 236,
+      "english": "I have run out of my medicine",
+      "tetum": "Hau nia aimoruk hotu ona",
+      "portuguese": "O meu medicamento acabou",
+      "indonesian": "Obat saya sudah habis"
+    },
+    {
+      "id": 237,
+      "english": "Please keep the receipt",
+      "tetum": "Favor rai resibu ne'e",
+      "portuguese": "Por favor, guarde o recibo",
+      "indonesian": "Tolong simpan struknya"
+    },
+    {
+      "id": 238,
+      "english": "Can I return this if unopened?",
+      "tetum": "Hau bele fo  fila fali ida ne'e wainhira hau seidauk loke ka?",
+      "portuguese": "Posso devolver isto se estiver fechado?",
+      "indonesian": "Bisakah saya mengembalikan ini jika belum dibuka?"
+    },
+    {
+      "id": 239,
+      "english": "Do you have a thermometer?",
+      "tetum": "Ita iha termometru ka?",
+      "portuguese": "Tem termómetro?",
+      "indonesian": "Apakah ada termometer?"
+    },
+    {
+      "id": 240,
+      "english": "I need bandages and antiseptic",
+      "tetum": "Hau presiza ligadura no antiseptiku",
+      "portuguese": "Preciso de ligaduras e antisséptico",
+      "indonesian": "Saya perlu perban dan antiseptik"
+    },
+    {
+      "id": 461,
+      "english": "There has been an accident",
+      "tetum": "Akontese ona asidente ida",
+      "portuguese": "Houve um acidente",
+      "indonesian": "Telah terjadi kecelakaan"
+    },
+    {
+      "id": 462,
+      "english": "Someone is injured",
+      "tetum": "Ema ida (balu) kanek",
+      "portuguese": "Alguém está ferido",
+      "indonesian": "Seseorang terluka"
+    },
+    {
+      "id": 463,
+      "english": "Please call an ambulance",
+      "tetum": "Favor bolu ambulánsia",
+      "portuguese": "Por favor, chame uma ambulância",
+      "indonesian": "Tolong panggil ambulans"
+    },
+    {
+      "id": 464,
+      "english": "There is a fire",
+      "tetum": "Iha ahi",
+      "portuguese": "Há um incêndio",
+      "indonesian": "Ada kebakaran"
+    },
+    {
+      "id": 465,
+      "english": "Call the fire service",
+      "tetum": "Bolu bombeiru",
+      "portuguese": "Chame os bombeiros",
+      "indonesian": "Panggil pemadam kebakaran"
+    },
+    {
+      "id": 466,
+      "english": "My bag has been stolen",
+      "tetum": "Ema naok tiha hau nia mala",
+      "portuguese": "Roubaram a minha mala",
+      "indonesian": "Tas saya dicuri"
+    },
+    {
+      "id": 467,
+      "english": "I lost my wallet",
+      "tetum": "Hau nia karteira lakon",
+      "portuguese": "Perdi a minha carteira",
+      "indonesian": "Saya kehilangan dompet saya"
+    },
+    {
+      "id": 468,
+      "english": "Please help this child",
+      "tetum": "Favor ajuda labarik ida ne'e",
+      "portuguese": "Por favor, ajude esta criança",
+      "indonesian": "Tolong bantu anak ini"
+    },
+    {
+      "id": 469,
+      "english": "Do not move him",
+      "tetum": "Keta muda nia",
+      "portuguese": "Não o movam",
+      "indonesian": "Jangan pindahkan dia"
+    },
+    {
+      "id": 470,
+      "english": "He cannot breathe properly",
+      "tetum": "Nia la bele dada iis diak",
+      "portuguese": "Ele não consegue respirar bem",
+      "indonesian": "Dia tidak bisa bernapas dengan baik"
+    },
+    {
+      "id": 471,
+      "english": "She is unconscious",
+      "tetum": "Nia lakon sentidu",
+      "portuguese": "Ela está inconsciente",
+      "indonesian": "Dia tidak sadar"
+    },
+    {
+      "id": 472,
+      "english": "We need help immediately",
+      "tetum": "Ami presiza ajuda lalais",
+      "portuguese": "Precisamos de ajuda imediatamente",
+      "indonesian": "Kami perlu bantuan segera"
+    },
+    {
+      "id": 473,
+      "english": "Please stay calm",
+      "tetum": "Favor hakmatek-an",
+      "portuguese": "Por favor, mantenha a calma",
+      "indonesian": "Tolong tetap tenang"
+    },
+    {
+      "id": 474,
+      "english": "Move away from the road",
+      "tetum": "Sés husi dalan",
+      "portuguese": "Afaste-se da estrada",
+      "indonesian": "Menjauh dari jalan"
+    },
+    {
+      "id": 475,
+      "english": "The child is missing",
+      "tetum": "Labarik lakon",
+      "portuguese": "A criança desapareceu",
+      "indonesian": "Anaknya hilang"
+    },
+    {
+      "id": 476,
+      "english": "Please lock the door",
+      "tetum": "Favor taka odamatan",
+      "portuguese": "Por favor, tranque a porta",
+      "indonesian": "Tolong kunci pintunya"
+    },
+    {
+      "id": 477,
+      "english": "Is anyone inside?",
+      "tetum": "Iha ema ruma iha laran ka?",
+      "portuguese": "Está alguém lá dentro?",
+      "indonesian": "Apakah ada orang di dalam?"
+    },
+    {
+      "id": 478,
+      "english": "Do not touch that",
+      "tetum": "Keta kaer ida ne'ebá",
+      "portuguese": "Não toque nisso",
+      "indonesian": "Jangan sentuh itu"
+    },
+    {
+      "id": 479,
+      "english": "Where is the nearest police post?",
+      "tetum": "Postu polísia besik liu iha ne'ebé?",
+      "portuguese": "Onde fica o posto policial mais próximo?",
+      "indonesian": "Pos polisi terdekat di mana?"
+    },
+    {
+      "id": 480,
+      "english": "I want to report an incident",
+      "tetum": "Hau hakarak relata insidente ida",
+      "portuguese": "Quero denunciar um incidente",
+      "indonesian": "Saya ingin melaporkan suatu kejadian"
+    }
+  ]
+}

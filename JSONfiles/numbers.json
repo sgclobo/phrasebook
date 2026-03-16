@@ -1,0 +1,356 @@
+{
+  "id": 2,
+  "name": "Numbers, Time & Weather",
+  "phrases": [
+    {
+      "id": 21,
+      "english": "One",
+      "tetum": "Ida",
+      "portuguese": "Um",
+      "indonesian": "Satu"
+    },
+    {
+      "id": 22,
+      "english": "Two",
+      "tetum": "Rua",
+      "portuguese": "Dois",
+      "indonesian": "Dua"
+    },
+    {
+      "id": 23,
+      "english": "Three",
+      "tetum": "Tolu",
+      "portuguese": "Três",
+      "indonesian": "Tiga"
+    },
+    {
+      "id": 24,
+      "english": "Four",
+      "tetum": "Haat",
+      "portuguese": "Quatro",
+      "indonesian": "Empat"
+    },
+    {
+      "id": 25,
+      "english": "Five",
+      "tetum": "Lima",
+      "portuguese": "Cinco",
+      "indonesian": "Lima"
+    },
+    {
+      "id": 26,
+      "english": "Ten",
+      "tetum": "Sanulu",
+      "portuguese": "Dez",
+      "indonesian": "Sepuluh"
+    },
+    {
+      "id": 27,
+      "english": "Twenty",
+      "tetum": "Ruanulu",
+      "portuguese": "Vinte",
+      "indonesian": "Dua puluh"
+    },
+    {
+      "id": 28,
+      "english": "One hundred",
+      "tetum": "Atus ida",
+      "portuguese": "Cem",
+      "indonesian": "Seratus"
+    },
+    {
+      "id": 29,
+      "english": "One thousand",
+      "tetum": "Rihun ida",
+      "portuguese": "Mil",
+      "indonesian": "Seribu"
+    },
+    {
+      "id": 30,
+      "english": "How much?",
+      "tetum": "Hira?",
+      "portuguese": "Quanto?",
+      "indonesian": "Berapa?"
+    },
+    {
+      "id": 301,
+      "english": "It looks like rain",
+      "tetum": "Hanesan atu udan",
+      "portuguese": "Parece que vai chover",
+      "indonesian": "Sepertinya akan hujan"
+    },
+    {
+      "id": 302,
+      "english": "The sun is very strong today",
+      "tetum": "Ohin loro-matan maka'as loos",
+      "portuguese": "O sol está muito forte hoje",
+      "indonesian": "Matahari sangat terik hari ini"
+    },
+    {
+      "id": 303,
+      "english": "It is cloudy this morning",
+      "tetum": "Dader ida nee kalohan nakukun",
+      "portuguese": "Está nublado esta manhã",
+      "indonesian": "Pagi ini berawan"
+    },
+    {
+      "id": 304,
+      "english": "The air feels humid",
+      "tetum": "Anin sente úmidu",
+      "portuguese": "O ar está húmido",
+      "indonesian": "Udara terasa lembap"
+    },
+    {
+      "id": 305,
+      "english": "There will be strong wind tonight",
+      "tetum": "Kalan ne'e sei iha anin boot",
+      "portuguese": "Haverá vento forte esta noite",
+      "indonesian": "Akan ada angin kencang malam ini"
+    },
+    {
+      "id": 306,
+      "english": "Please bring an umbrella",
+      "tetum": "Favor lori guarda-chuva",
+      "portuguese": "Por favor, traga um guarda-chuva",
+      "indonesian": "Tolong bawa payung"
+    },
+    {
+      "id": 307,
+      "english": "The road may flood",
+      "tetum": "Dalan bele nakonu ho bé",
+      "portuguese": "A estrada pode inundar",
+      "indonesian": "Jalannya bisa banjir"
+    },
+    {
+      "id": 308,
+      "english": "The weather is getting cooler",
+      "tetum": "Tempu sai malirin liu",
+      "portuguese": "O tempo está a ficar mais fresco",
+      "indonesian": "Cuacanya semakin sejuk"
+    },
+    {
+      "id": 309,
+      "english": "It was very hot yesterday",
+      "tetum": "Horseik manas loos",
+      "portuguese": "Ontem esteve muito calor",
+      "indonesian": "Kemarin sangat panas"
+    },
+    {
+      "id": 310,
+      "english": "The sky is clear now",
+      "tetum": "Lalehan moos agora",
+      "portuguese": "O céu está limpo agora",
+      "indonesian": "Langit cerah sekarang"
+    },
+    {
+      "id": 311,
+      "english": "The forecast says more rain",
+      "tetum": "Previzaun dehan sei udan tan",
+      "portuguese": "A previsão diz que vai chover mais",
+      "indonesian": "Prakiraan mengatakan akan hujan lagi"
+    },
+    {
+      "id": 312,
+      "english": "The storm is moving away",
+      "tetum": "Tempestade baa dook ona",
+      "portuguese": "A tempestade está a afastar-se",
+      "indonesian": "Badai sedang menjauh"
+    },
+    {
+      "id": 313,
+      "english": "We should leave before it rains",
+      "tetum": "Ita tenke sai molok udan",
+      "portuguese": "Devemos sair antes que chova",
+      "indonesian": "Kita harus pergi sebelum hujan"
+    },
+    {
+      "id": 314,
+      "english": "It might be windy near the coast",
+      "tetum": "Bele iha anin iha tasi-ibun",
+      "portuguese": "Pode haver vento junto à costa",
+      "indonesian": "Mungkin berangin di dekat pantai"
+    },
+    {
+      "id": 315,
+      "english": "The ground is still wet",
+      "tetum": "Rai sei bokon hela",
+      "portuguese": "O chão ainda está molhado",
+      "indonesian": "Tanah masih basah"
+    },
+    {
+      "id": 316,
+      "english": "The rain has stopped",
+      "tetum": "Udan para ona",
+      "portuguese": "A chuva parou",
+      "indonesian": "Hujan sudah berhenti"
+    },
+    {
+      "id": 317,
+      "english": "Please close the window",
+      "tetum": "Favor taka janela",
+      "portuguese": "Por favor, feche a janela",
+      "indonesian": "Tolong tutup jendelanya"
+    },
+    {
+      "id": 318,
+      "english": "The sea looks rough today",
+      "tetum": "Tasi hanesan laloran boot ohin",
+      "portuguese": "O mar parece agitado hoje",
+      "indonesian": "Laut tampak ombak besar hari ini"
+    },
+    {
+      "id": 319,
+      "english": "It is too dusty outside",
+      "tetum": "Iha liur rai-rahun barak loos",
+      "portuguese": "Está muito poeirento lá fora",
+      "indonesian": "Di luar terlalu berdebu"
+    },
+    {
+      "id": 320,
+      "english": "Tomorrow may be brighter",
+      "tetum": "Aban bele naroman liu",
+      "portuguese": "Amanhã poderá estar mais aberto",
+      "indonesian": "Besok mungkin akan lebih cerah"
+    },
+    {
+      "id": 321,
+      "english": "What day is today?",
+      "tetum": "Ohin loron saida?",
+      "portuguese": "Que dia é hoje?",
+      "indonesian": "Hari ini hari apa?"
+    },
+    {
+      "id": 322,
+      "english": "What date is it?",
+      "tetum": "Data hira ohin?",
+      "portuguese": "Qual é a data de hoje?",
+      "indonesian": "Tanggal berapa hari ini?"
+    },
+    {
+      "id": 323,
+      "english": "I will arrive early",
+      "tetum": "Hau sei to'o sedu",
+      "portuguese": "Chegarei cedo",
+      "indonesian": "Saya akan datang lebih awal"
+    },
+    {
+      "id": 324,
+      "english": "I may be a little late",
+      "tetum": "Hau bele tarde uitoan",
+      "portuguese": "Posso chegar um pouco atrasado",
+      "indonesian": "Saya mungkin sedikit terlambat"
+    },
+    {
+      "id": 325,
+      "english": "Let us meet at noon",
+      "tetum": "Mai ita hasoru malu iha meiu-dia",
+      "portuguese": "Vamos encontrar-nos ao meio-dia",
+      "indonesian": "Mari bertemu siang hari"
+    },
+    {
+      "id": 326,
+      "english": "The office opens in the morning",
+      "tetum": "Eskritoriu loke dadeer",
+      "portuguese": "O escritório abre de manhã",
+      "indonesian": "Kantor buka pagi hari"
+    },
+    {
+      "id": 327,
+      "english": "Please come before lunchtime",
+      "tetum": "Favor mai antes tempu almosu",
+      "portuguese": "Por favor, venha antes da hora de almoço",
+      "indonesian": "Tolong datang sebelum jam makan siang"
+    },
+    {
+      "id": 328,
+      "english": "We met last month",
+      "tetum": "Ita hasoru malu fulan kotuk",
+      "portuguese": "Encontrámo-nos no mês passado",
+      "indonesian": "Kami bertemu bulan lalu"
+    },
+    {
+      "id": 329,
+      "english": "The event is next Monday",
+      "tetum": "Eventu sei iha segunda-feira oin",
+      "portuguese": "O evento é na próxima segunda-feira",
+      "indonesian": "Acara itu hari Senin depan"
+    },
+    {
+      "id": 330,
+      "english": "I am free this afternoon",
+      "tetum": "Hau livre ohin loraik",
+      "portuguese": "Estou livre esta tarde",
+      "indonesian": "Saya bebas sore ini"
+    },
+    {
+      "id": 331,
+      "english": "Can we move it to next week?",
+      "tetum": "Ita bele muda ba semana oin ka?",
+      "portuguese": "Podemos adiar para a próxima semana?",
+      "indonesian": "Bisakah kita pindahkan ke minggu depan?"
+    },
+    {
+      "id": 332,
+      "english": "The meeting lasted one hour",
+      "tetum": "Reuniaun ne'e dura oras ida",
+      "portuguese": "A reunião durou uma hora",
+      "indonesian": "Rapat itu berlangsung satu jam"
+    },
+    {
+      "id": 333,
+      "english": "Please wait a few minutes",
+      "tetum": "Favor hein minutu balu",
+      "portuguese": "Por favor, espere alguns minutos",
+      "indonesian": "Tolong tunggu beberapa menit"
+    },
+    {
+      "id": 334,
+      "english": "I called you earlier",
+      "tetum": "Hau bolu tiha ona ita uluk",
+      "portuguese": "Liguei-lhe mais cedo",
+      "indonesian": "Saya menelepon Anda tadi"
+    },
+    {
+      "id": 335,
+      "english": "We will finish by evening",
+      "tetum": "Ita sei remata to'o kalan",
+      "portuguese": "Terminaremos até ao fim da tarde",
+      "indonesian": "Kami akan selesai menjelang malam"
+    },
+    {
+      "id": 336,
+      "english": "The shop is closed on Sundays",
+      "tetum": "Loja taka iha domingu",
+      "portuguese": "A loja está fechada aos domingos",
+      "indonesian": "Toko tutup pada hari Minggu"
+    },
+    {
+      "id": 337,
+      "english": "Please confirm the schedule",
+      "tetum": "Favor konfirma orariu",
+      "portuguese": "Por favor, confirme o horário",
+      "indonesian": "Tolong konfirmasi jadwalnya"
+    },
+    {
+      "id": 338,
+      "english": "I was there two days ago",
+      "tetum": "Hau iha ne'ebá loron rua liuba",
+      "portuguese": "Estive lá há dois dias",
+      "indonesian": "Saya ada di sana dua hari lalu"
+    },
+    {
+      "id": 339,
+      "english": "The deadline was extended",
+      "tetum": "Prazu prolonga tan ona",
+      "portuguese": "O prazo foi prolongado",
+      "indonesian": "Batas waktunya diperpanjang"
+    },
+    {
+      "id": 340,
+      "english": "Please mark the date on the calendar",
+      "tetum": "Favor marka data iha kalendariu",
+      "portuguese": "Por favor, marque a data no calendário",
+      "indonesian": "Tolong tandai tanggalnya di kalender"
+    }
+  ]
+}
